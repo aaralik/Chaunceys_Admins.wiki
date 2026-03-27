@@ -11,18 +11,20 @@ This project was worked on by Jayden Falcone, Elijah Gronlund, and Nilufer Gungo
 
 # Final Project VMs
 
-| VM Name | LAN IP | Quick Description |
+
+| VM Name | IP Assignments | Quick Description |
 | --- | --- | --- |
-| [fw01](url) | 172.16.1.2 |
+| [fw01](url) | WAN 10.0.17.200 LAN 172.16.1.2 |
+| [docker](url) | 172.16.1.5 | 
 | [dc1](url) | 172.16.1.12 |
 | [dc2](url) | 172.16.1.13 |
-| [dfs1](url) | 
-| [dfs2](url) | 
-| [dhcp1](url) |
-| [dhcp2](url) |
-| [util](url) |
-| [mgmt1](url) | 
-| [mgmt2](url) | 
+| [dfs1](url) | N/A |
+| [dfs2](url) | N/A | 
+| [dhcp1](url) | 172.16.1.10 |
+| [dhcp2](url) | 172.16.1.11 |
+| [util](url) | 172.16.1.15 |
+| [mgmt1](url) | 172.16.1.14 | 
+| [mgmt2](url) | 172.16.1.16 |
 | [w1](url) | DHCP (172.16.1.[100-150] |
 | [w2](url) | DHCP (172.16.1.[100-150] |
 
