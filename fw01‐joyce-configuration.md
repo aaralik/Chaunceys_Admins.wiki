@@ -29,11 +29,21 @@ Fist thing to do when we boot into the firewall is to configure out WAN and LAN 
 
 Next we have to do is configure the IP addresses, both are on a /24 subnet. Do not configure IPv6 or DHCP on WAN or LAN
 
-- Upstream WAN gateway: 10.0.17.200
+- Upstream WAN gateway: 10.0.17.2
 - WAN: 10.0.17.200
 - LAN: 172.16.1.2
 
 Now we can access pfsense at https://172.16.1.2
 ---
 ### Pfsense 
+
+Now that we have access to pfsense we can then configure our firewall pfsense admin account
+
+- Hostname: fw01-joyce
+- Domain: chauncey.local
+- Primary DNS server 8.8.8.8
+- Secondary DNS server 1.1.1.1
+- Leave override DNS box checked 
+- Uncheck Block RFC1918 Private Networks
+- <img width="909" height="101" alt="image" src="https://github.com/user-attachments/assets/070609b4-625b-4a40-9bc7-283ef8f268ef" />
 
