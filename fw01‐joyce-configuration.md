@@ -2,7 +2,13 @@
 
 ---
 This will be the configuration set up that the Chauncey Admins are running for our final project in SYS-265, This page will document all current configurations that we have in place and active.
+
+- WAN IP: 10.0.17.200
+- LAN IP: 172.16.1.2
 ---
+
+
+
 ### Hardware 
 
 First check to ensure your network adapter is on both the WAN and LAN for your group and class section. 
@@ -15,7 +21,17 @@ Also make sure that your firewall is turned on, for this project we have a lot o
 
 ---
 
-### Configuration
+### Firewall interfaces/adapter 
+
+Fist thing to do when we boot into the firewall is to configure out WAN and LAN adapters so traffic can be directed to the correct location, make sure not to set up VLANS  
+- em0: WAN 
+- em1: LAN
+
+Next we have to do is configure the IP addresses, both are on a /24 subnet. Do not configure IPv6 or DHCP on WAN or LAN
+
+- Upstream WAN gateway: 10.0.17.200
+- WAN: 10.0.17.200
+- LAN: 172.16.1.2
 
 ---
 
