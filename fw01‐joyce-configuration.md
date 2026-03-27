@@ -33,5 +33,7 @@ Next we have to do is configure the IP addresses, both are on a /24 subnet. Do n
 - WAN: 10.0.17.200
 - LAN: 172.16.1.2
 
+Now we can access pfsense at https://172.16.1.2
 ---
+### Pfsense 
 
