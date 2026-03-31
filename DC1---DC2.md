@@ -46,4 +46,4 @@ Now, we are going to start installing our Active Directory Services on both mach
 <img width="1854" height="486" alt="image" src="https://github.com/user-attachments/assets/5d57c9b0-6aff-4c9e-90d4-597eeda4c479" />
 
 
-
+The rest of the Active Directory installation will take place on mgmt01. The documentation for that can be found [here.](url)
