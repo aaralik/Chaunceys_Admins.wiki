@@ -13,7 +13,7 @@ This project was worked on by Jayden Falcone, Elijah Gronlund, and Nilufer Gungo
 
 | VM Name | IP Assignments | Quick Description |
 | --- | --- | --- |
-| [fw01](url) | WAN 10.0.17.200 / LAN 172.16.1.2 |
+| [fw01](https://github.com/aaralik/Chaunceys_Admins/wiki/fw01‐joyce-configuration) | WAN 10.0.17.200 / LAN 172.16.1.2 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | [docker](url) | 172.16.1.5 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
