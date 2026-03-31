@@ -1,4 +1,4 @@
-# wks01 & wks02
+# w01 & w02
 
 For the hardware settings of wks01, you need to change the network adapter to LAN.
 
@@ -8,6 +8,12 @@ Moving on, I made a new admin account by navigating to "lusrmgr.msc" and then fo
 
 Furthermore, since we are using a Windows OS version 11, I navigated to "View Network Connections > Ethernet > Properties > IPv4 Properties. The following configuration was set:
 
+w01:
+
 <img width="315" height="356" alt="image" src="https://github.com/user-attachments/assets/1bfb342a-08c8-4aba-8ff0-b65e567095d3" />
+
+w02:
+
+<img width="441" height="501" alt="image" src="https://github.com/user-attachments/assets/8f50e071-3ab2-4bb7-aa94-29a885b47656" />
 
 After that restart is needed for these changes to apply.
