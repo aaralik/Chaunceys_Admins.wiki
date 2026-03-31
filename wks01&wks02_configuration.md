@@ -8,6 +8,6 @@ Moving on, I made a new admin account by navigating to "lusrmgr.msc" and then fo
 
 Furthermore, since we are using a Windows OS version 11, I navigated to "View Network Connections > Ethernet > Properties > IPv4 Properties. The following configuration was set:
 
-<image goes here>
+<img width="315" height="356" alt="image" src="https://github.com/user-attachments/assets/1bfb342a-08c8-4aba-8ff0-b65e567095d3" />
 
 After that restart is needed for these changes to apply.
