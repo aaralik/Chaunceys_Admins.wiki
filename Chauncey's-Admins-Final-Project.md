@@ -31,8 +31,8 @@ This project was worked on by Jayden Falcone, Elijah Gronlund, and Nilufer Gungo
 | [mgmt1](url) | 172.16.1.14 | 
 | [mgmt2](url) | 172.16.1.16 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| [w1](url) | DHCP (172.16.1.[100-150] / Static 172.16.1.101 |
-| [w2](url) | DHCP (172.16.1.[100-150] / Static 172.16.1.102 |
+| [w1](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01&wks02_configuration) | DHCP (172.16.1.[100-150] / Static 172.16.1.101 |
+| [w2](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01&wks02_configuration) | DHCP (172.16.1.[100-150] / Static 172.16.1.102 |
 
 ***
 
