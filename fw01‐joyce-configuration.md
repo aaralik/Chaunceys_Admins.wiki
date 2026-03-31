@@ -44,6 +44,6 @@ Now that we have access to pfsense we can then configure our firewall pfsense ad
 - Primary DNS server 8.8.8.8
 - Secondary DNS server 1.1.1.1
 - Leave override DNS box checked 
-- Uncheck Block RFC1918 Private Networks
+- Uncheck Block RFC1918 Private Networks as shown below:
 - <img width="909" height="101" alt="image" src="https://github.com/user-attachments/assets/070609b4-625b-4a40-9bc7-283ef8f268ef" />
-
+- LAN IP Address = 172.16.1.2 | Subnet Mask = 24
