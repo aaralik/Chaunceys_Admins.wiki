@@ -39,11 +39,10 @@ Next, we want to change the hostname, which can also be seen in the screenshots 
 
 ## Install AD DS 
 
-Now, we are going to start installing our Active Directory Services on both machines using the commands in the screenshots below: 
+Now, we are going to start installing our Active Directory Services on DC01 using the commands in the screenshots below: 
 
 <img width="1486" height="298" alt="image" src="https://github.com/user-attachments/assets/f8844d0d-3f54-4649-a693-ab8b7ad33189" />
 
 <img width="1854" height="486" alt="image" src="https://github.com/user-attachments/assets/5d57c9b0-6aff-4c9e-90d4-597eeda4c479" />
-
 
 ### The rest of the Active Directory installation will take place on mgmt01. The documentation for that can be found [here.](url)
