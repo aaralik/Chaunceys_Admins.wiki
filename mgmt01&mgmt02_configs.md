@@ -8,7 +8,7 @@ Moving on, I made a new admin account by navigating to "lusrmgr.msc" and then fo
 
 Furthermore, since we are using a Windows OS version 11, I navigated to "View Network Connections > Ethernet > Properties > IPv4 Properties. The following configuration was set:
 
-<img width="442" height="501" alt="image" src="https://github.com/user-attachments/assets/43040719-8aaf-4f9c-8c1d-e6e135d91bc0" />
+<img width="444" height="499" alt="image" src="https://github.com/user-attachments/assets/3a5306af-0499-4b3a-9b33-6d6783057e5e" />
 
 After that restart is needed for these changes to apply.
 
