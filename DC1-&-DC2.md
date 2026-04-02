@@ -21,6 +21,10 @@ First, configure the IP address of the DC, which can be seen in the screenshots 
 
 <img width="724" height="139" alt="image" src="https://github.com/user-attachments/assets/463e0122-e2d3-4232-b1a8-fa77347c490e" />
 
+For DC02, make sure to set the DNS server to DC01's IP address so we can join it to the domain. Without this, you will not be able to join DC02 to the domain. 
+
+<img width="1062" height="174" alt="image" src="https://github.com/user-attachments/assets/73c310d3-4964-472c-b50b-0828cd5b941e" />
+
 ***
 
 ## Hostname
@@ -44,5 +48,7 @@ Now, we are going to start installing our Active Directory Services on DC01 usin
 <img width="1486" height="298" alt="image" src="https://github.com/user-attachments/assets/f8844d0d-3f54-4649-a693-ab8b7ad33189" />
 
 <img width="1854" height="486" alt="image" src="https://github.com/user-attachments/assets/5d57c9b0-6aff-4c9e-90d4-597eeda4c479" />
+
+On DC02, perform the first command the same, but don't perform the second one. 
 
 ### The rest of the Active Directory installation will take place on mgmt01. The documentation for that can be found [here.](url)
