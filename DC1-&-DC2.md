@@ -51,4 +51,4 @@ Now, we are going to start installing our Active Directory Services on DC01 usin
 
 On DC02, perform the first command the same, but don't perform the second one. 
 
-### The rest of the Active Directory installation will take place on mgmt01. The documentation for that can be found [here.](url)
+### The rest of the Active Directory installation will take place on mgmt01. The documentation for that can be found [here.](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt1-&-mgmt2-Tools-Set-up)
