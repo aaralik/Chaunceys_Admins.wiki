@@ -80,3 +80,5 @@ As you can see in the screenshot above, without configuring anything in DNS Mana
 
 Now we can join the remaining computers we set up to the domain. To test that we are properly running our DNS server, we can add mgmt to the DNS server. 
 
+<img width="794" height="914" alt="image" src="https://github.com/user-attachments/assets/88fd2f7d-6e28-4f91-a5c2-333efb87171c" />
+
