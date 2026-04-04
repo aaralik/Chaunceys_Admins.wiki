@@ -76,3 +76,7 @@ As you can see in the screenshot above, without configuring anything in DNS Mana
 
 ***
 
+# Joining to a Domain
+
+Now we can join the remaining computers we set up to the domain. To test that we are properly running our DNS server, we can add mgmt to the DNS server. 
+
