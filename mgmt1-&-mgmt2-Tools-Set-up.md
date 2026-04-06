@@ -1,4 +1,4 @@
-This documentation will be entirely about setting up the tools we will be using on mgmt, such as DNS, DHCP, and other tools. 
+This documentation will focus entirely on setting up the tools we will use on mgmt, such as DNS, DHCP, and others. 
 
 ***
 
@@ -20,13 +20,13 @@ This will prompt you to log in to the domain with a user account. Once complete,
 
 # Domain Controller
 
-Since we ran commands on both of the DC machines earlier, we don't have to set up anything on DC01 and only a small portion on DC02 to get our redundant AD. 
+Since we ran commands on both DC machines earlier, we don't have to set up anything on DC01, and only a small portion on DC02 to get our redundant AD. 
 
 From Server Manager, follow the prompts and boxes seen in the screenshot below:
 
 <img width="1526" height="1118" alt="image" src="https://github.com/user-attachments/assets/bce2bd0d-201a-4573-9361-6c0554e9d999" />
 
-In this window above, make sure to supply credentials to perform the operation. 
+In this window above, make sure to supply credentials to operate. 
 
 <img width="1520" height="1120" alt="image" src="https://github.com/user-attachments/assets/1e3ee120-6980-4a9a-9946-25194a2841e5" />
 
@@ -34,7 +34,7 @@ In this window above, make sure to supply credentials to perform the operation.
 
 The box above shows that we will use DC01 as our replication Domain for the domain controller. 
 
-All other windows are in the default configuration, so we can go ahead and just start the installation. 
+All other windows are in their default configuration so that we can proceed with the installation. 
 
 <img width="1522" height="1114" alt="image" src="https://github.com/user-attachments/assets/7b30056e-5bb9-44f2-b004-ce6a8ab88c24" />
 
@@ -68,7 +68,7 @@ The final page should look like the image above.
 
 ## Why Wait? 
 
-I took the liberty of waiting on installing DNS until after we set up our redundant AD between DC01 and DC01 to test the redundancy behind it. In theory, they should be updating consistently to maintain seamless failover. So, everything done on DC01 should automatically update on DC02. It was also a good way to verify if we had set up the redundant AD correctly. 
+I waited to install DNS until after we set up our redundant AD between DC01 and DC01 to test its redundancy. In theory, they should be updating consistently to maintain seamless failover. So, everything done on DC01 should automatically update on DC02. It was also a good way to verify if we had set up the redundant AD correctly. 
 
 <img width="1512" height="1062" alt="image" src="https://github.com/user-attachments/assets/1f1e5a6c-5d02-438a-94c2-b93c54b17e61" />
 
@@ -76,9 +76,18 @@ As you can see in the screenshot above, without configuring anything in DNS Mana
 
 ***
 
-# Joining to a Domain
+# Joining a Domain
 
 Now we can join the remaining computers we set up to the domain. To test that we are properly running our DNS server, we can add mgmt to the DNS server. 
 
 <img width="794" height="914" alt="image" src="https://github.com/user-attachments/assets/88fd2f7d-6e28-4f91-a5c2-333efb87171c" />
 
+To join other computers to the domain, make sure those machines are listed in your server's DNS manager. 
+
+<img width="1506" height="1046" alt="image" src="https://github.com/user-attachments/assets/15dd319f-e8f1-473b-b1d6-e4c4a2b9f74e" />
+
+Now, you should be able to add our DNS server to the IP configuration of the other computers in the domain. 
+
+<img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/35998995-c7a6-41cc-a030-9397b603c3aa" />
+
+With that, we have successfully configured our DNS server through mgmt01. 
