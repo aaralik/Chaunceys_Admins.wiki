@@ -17,8 +17,8 @@ This project was worked on by Jayden Falcone, Elijah Gronlund, and Nilufer Gungo
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | [docker](url) | 172.16.1.5 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| [dc1](url) | 172.16.1.12 |
-| [dc2](url) | 172.16.1.13 |
+| [dc1](https://github.com/aaralik/Chaunceys_Admins/wiki/DC1-&-DC2) | 172.16.1.12 |
+| [dc2](https://github.com/aaralik/Chaunceys_Admins/wiki/DC1-&-DC2) | 172.16.1.13 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | [dfs1](url) | N/A |
 | [dfs2](url) | N/A | 
@@ -28,8 +28,8 @@ This project was worked on by Jayden Falcone, Elijah Gronlund, and Nilufer Gungo
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | [util](url) | 172.16.1.15 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| [mgmt1](url) | 172.16.1.14 | 
-| [mgmt2](url) | 172.16.1.16 |
+| [mgmt1](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01&mgmt02_configs) | 172.16.1.14 | 
+| [mgmt2](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01&mgmt02_configs) | 172.16.1.16 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | [w1](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01&wks02_configuration) | DHCP (172.16.1.[100-150] / Static 172.16.1.101 |
 | [w2](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01&wks02_configuration) | DHCP (172.16.1.[100-150] / Static 172.16.1.102 |
