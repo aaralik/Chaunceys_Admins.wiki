@@ -43,3 +43,6 @@ We need to configure the netplan so we will be locating ourselves to the /etc/ne
 
 `sudo netplan apply`
 
+***
+
+Next, we need to continue the [setup](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt1-&-mgmt2-Tools-Set-up) from the server manager on mgmt01. 
