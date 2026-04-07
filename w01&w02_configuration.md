@@ -17,3 +17,6 @@ w02:
 <img width="441" height="501" alt="image" src="https://github.com/user-attachments/assets/8f50e071-3ab2-4bb7-aa94-29a885b47656" />
 
 After that restart is needed for these changes to apply.
+
+---
+As of 4/7/26 w01 & w02 both now get served a dhcp IP address 
