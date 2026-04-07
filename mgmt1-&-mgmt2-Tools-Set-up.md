@@ -91,3 +91,18 @@ Now, you should be able to add our DNS server to the IP configuration of the oth
 <img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/35998995-c7a6-41cc-a030-9397b603c3aa" />
 
 With that, we have successfully configured our DNS server through mgmt01. 
+
+# mgmt02
+
+Installing the following to domain join mgmt02:
+
+```
+sudo apt-get update
+sudo realm discover chauncey.local
+```
+<img width="1381" height="37" alt="image" src="https://github.com/user-attachments/assets/caee2213-9b81-4768-89ce-5544c4ad23fe" />
+
+```
+sudo realm join chauncey.local
+realm list
+```
