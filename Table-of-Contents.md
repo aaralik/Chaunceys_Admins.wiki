@@ -6,6 +6,7 @@ This page will serve as a Table of Contents to make it easier to navigate our pr
 
 # [Introduction](https://github.com/aaralik/Chaunceys_Admins/wiki/Chauncey's-Admins-Final-Project)
 
+***
 
 ## Milestone 1:
 - <img width="607" height="638" alt="image" src="https://github.com/user-attachments/assets/a4c2d615-1892-4e59-af0c-a3354ae088e8" />
