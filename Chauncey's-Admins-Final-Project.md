@@ -23,8 +23,8 @@ This project was worked on by Jayden Falcone, Elijah Gronlund, and Nilufer Gungo
 | [dfs1](url) | N/A |
 | [dfs2](url) | N/A | 
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| [dhcp1](url) | 172.16.1.10 |
-| [dhcp2](url) | 172.16.1.11 |
+| [dhcp1](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp01-&-dhcp02-Configuration) | 172.16.1.10 |
+| [dhcp2](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp01-&-dhcp02-Configuration) | 172.16.1.11 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | [util](url) | 172.16.1.15 |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
