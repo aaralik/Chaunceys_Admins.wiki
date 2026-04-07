@@ -16,3 +16,4 @@ This page will serve as a Table of Contents to make it easier to navigate our pr
 
 
 ## Milestone 2:
+- <img width="953" height="825" alt="image" src="https://github.com/user-attachments/assets/a28bfb3f-b11b-4493-af90-b4aa8e79af1d" />
