@@ -40,7 +40,7 @@ This project was worked on by Jayden Falcone, Elijah Gronlund, and Nilufer Gungo
 
 | Task | Description | Test |
 | --- | --- | --- |
-| 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2 and still manage AD and log in via W1 + W2 + MGMT1. | [Test1](url)
+| 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2 and still manage AD and log in via W1 + W2 + MGMT1. | [Test1](https://drive.google.com/file/d/1RCRqWW5vE3Wu7kYMJW_v8XE2VGlrzmMz/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or DHCP2, and run ipconfig /release and /renew from W1. | 
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
