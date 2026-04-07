@@ -14,7 +14,7 @@ sudo usermod -aG sudo chauncey-loc
 - Once we have added out adm user we can now create the network configs via modifying/creating a installer-config.yaml
 
 `sudo vi 00-installer-config.yaml`
-<img width="684" height="384" alt="image" src="https://github.com/user-attachments/assets/d0fb9344-b65b-4220-b574-2e5bcac42a5c" />
+<img width="561" height="351" alt="image" src="https://github.com/user-attachments/assets/5cec0c6d-0084-4bde-aa52-3edb16e2070b" />
 
 - To make sure there are no issues with Syntax run `sudo netplan apply`
 
