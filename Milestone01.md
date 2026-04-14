@@ -38,10 +38,10 @@ Provide a quick video proving:
 
 ### VMs Used
 
-* fw01-joyce
-* mgmt01-joyce
-* mgmt02-joyce
-* dc01-joyce
-* dc02-joyce
-* wks01-joyce
-* wks02-joyce
+* [fw01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/fw01%E2%80%90joyce)
+* [mgmt01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01%E2%80%90joyce)
+* [mgmt02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce)
+* [dc01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc01%E2%80%90joyce)
+* [dc02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc02%E2%80%90joyce)
+* [wks01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01%E2%80%90joyce)
+* [wks02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02%E2%80%90joyce)
