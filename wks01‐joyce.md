@@ -1,22 +1,42 @@
-# w01 & w02
+# wks01 🌲 
 
-For the hardware settings of wks01, you need to change the network adapter to LAN.
+This will be a regular workstation for users for our final project.
+***
+## Network Adapters
 
-Following this, I renamed my by PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > wks01-joyce"
+* LAN
+***
 
-Moving on, I made a new admin account by navigating to "lusrmgr.msc" and then following this go to Users and right click to make a New User and then add a user name of "chauncey-loc". Make sure to set a password and choose "Password Never Expires". After that, go to "Groups" and add the "chauncey-loc" user into the Administrator's group.
+## IP Address
 
-Furthermore, since we are using a Windows OS version 11, I navigated to "View Network Connections > Ethernet > Properties > IPv4 Properties. The following configuration was set:
+Since we are using a Windows OS version 11, I navigated to "View Network Connections > Ethernet > Properties > IPv4 Properties. The following configuration was set:
 
-w01:
+* Before DHCP: 172.16.1.101
 
-<img width="315" height="356" alt="image" src="https://github.com/user-attachments/assets/1bfb342a-08c8-4aba-8ff0-b65e567095d3" />
+* After DHCP: 172.16.1.100
 
-w02:
+* Default Gateway: 172.16.1.2
 
-<img width="441" height="501" alt="image" src="https://github.com/user-attachments/assets/8f50e071-3ab2-4bb7-aa94-29a885b47656" />
+## Account Creation
 
-After that restart is needed for these changes to apply.
+We renamed our PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > wks01-joyce"
 
----
-As of 4/7/26 w01 & w02 both now get served a dhcp IP address 
+Moving on, we made a new admin account by navigating to "lusrmgr.msc" and then following this go to Users and right click to make a New User and then add a user name of "chauncey". Make sure to set a password and choose "Password Never Expires". After that, go to "Groups" and add the "chauncey" user into the Administrator's group. After that restart is needed for these changes to apply.
+
+## Domain Joining
+
+We then added "chauncey.local" to the domain and created PTR records for it in mgmt01-joyce:
+
+<img width="304" height="370" alt="image" src="https://github.com/user-attachments/assets/60cd59da-c6d8-4b61-b3e1-0f28b56790bc" />
+
+***
+
+## DHCP & DYNAMIC IP ADDRESS
+
+For milestone02, we are changing from static to dynamic. For this to work, first the dhcp machines should be configured. After that we will be going to the command line and typing the following:
+
+```
+ipconfig /release
+ipconfig /renew
+ipconfig /all
+```
