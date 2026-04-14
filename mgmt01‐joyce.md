@@ -1,6 +1,19 @@
-This documentation will focus entirely on setting up the tools we will use on mgmt, such as DNS, DHCP, and others. 
+# mgmt01 💻 
+
+This documentation will focus entirely on setting up the tools we will use on mgmt01, such as DNS, DHCP, and others. 
 
 ***
+
+## Network Adapters:
+
+* LAN
+
+***
+## IP Address:
+
+* LAN IP: 172.16.1.14
+
+* Default Gateway: 172.16.1.2
 
 - First step is going to be going to the server manager and installing the tools needed. 
 
@@ -10,15 +23,7 @@ Server manager > manage > add roles and features > features (select the same fro
 
 ***
 
-### Kerberos Error
-
-Next, we will add our servers to the server manager for easier access and management. When you first do this, you will most likely get a kuberos error. To fix this, all we have to do is right-click the server having issues and click "manage as"
-
-This will prompt you to log in to the domain with a user account. Once complete, you will be able to manage both DC servers. 
-
-***
-
-# Domain Controller
+## Domain Controller
 
 Since we ran commands on both DC machines earlier, we don't have to set up anything on DC01, and only a small portion on DC02 to get our redundant AD. 
 
@@ -68,41 +73,28 @@ The final page should look like the image above.
 
 ## Why Wait? 
 
-I waited to install DNS until after we set up our redundant AD between DC01 and DC01 to test its redundancy. In theory, they should be updating consistently to maintain seamless failover. So, everything done on DC01 should automatically update on DC02. It was also a good way to verify if we had set up the redundant AD correctly. 
+I waited to install DNS until after we set up our redundant AD between DC01 and DC02 to test its redundancy. In theory, they should be updating consistently to maintain seamless failover. So, everything done on DC01 should automatically update on DC02. It was also a good way to verify if we had set up the redundant AD correctly. We now can see dc01-joyce and dc02-joyce present within the DNS Manager:
 
 <img width="1512" height="1062" alt="image" src="https://github.com/user-attachments/assets/1f1e5a6c-5d02-438a-94c2-b93c54b17e61" />
 
-As you can see in the screenshot above, without configuring anything in DNS Manager on DC02, our reverse lookup zone is already there. 
-
 ***
 
-# Joining a Domain
+## Domain Joining
 
-Now we can join the remaining computers we set up to the domain. To test that we are properly running our DNS server, we can add mgmt to the DNS server. 
+Now we can join the remaining computers we set up to the domain. To test that we are properly running our DNS server, we can add mgmt01 to the DNS server. Here we have the following IP configurations:
+
+* Preferred DNS Server: 172.16.1.12
+
+* Alternate DNS Server: 172.16.1.13
 
 <img width="794" height="914" alt="image" src="https://github.com/user-attachments/assets/88fd2f7d-6e28-4f91-a5c2-333efb87171c" />
 
 To join other computers to the domain, make sure those machines are listed in your server's DNS manager. 
 
-<img width="1506" height="1046" alt="image" src="https://github.com/user-attachments/assets/15dd319f-e8f1-473b-b1d6-e4c4a2b9f74e" />
+<img width="1066" height="422" alt="image" src="https://github.com/user-attachments/assets/f32c159f-8f1a-4e4d-994f-14056ef60aa4" />
 
 Now, you should be able to add our DNS server to the IP configuration of the other computers in the domain. 
 
 <img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/35998995-c7a6-41cc-a030-9397b603c3aa" />
 
-With that, we have successfully configured our DNS server through mgmt01. 
-
-# mgmt02
-
-Installing the following to domain join mgmt02:
-
-```
-sudo apt-get update
-sudo realm discover chauncey.local
-```
-<img width="1381" height="37" alt="image" src="https://github.com/user-attachments/assets/caee2213-9b81-4768-89ce-5544c4ad23fe" />
-
-```
-sudo realm join chauncey.local
-realm list
-```
+With that, we have successfully configured our DNS server through mgmt01-joyce!!!
