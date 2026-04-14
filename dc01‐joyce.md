@@ -36,3 +36,18 @@ Now, we are going to start installing our Active Directory Services on DC01 usin
 <img width="1486" height="298" alt="image" src="https://github.com/user-attachments/assets/f8844d0d-3f54-4649-a693-ab8b7ad33189" />
 
 <img width="1854" height="486" alt="image" src="https://github.com/user-attachments/assets/5d57c9b0-6aff-4c9e-90d4-597eeda4c479" />
+
+---
+
+## Installing SSH
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+
+Start-Service sshd
+Set-Service -Name sshd -StartupType Automatic
+
+Get-Service sshd
+```
+
+<img width="915" height="387" alt="image" src="https://github.com/user-attachments/assets/57020fc1-2f2e-4d42-ad72-e295c906b7fe" />
+
