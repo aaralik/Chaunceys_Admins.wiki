@@ -34,7 +34,7 @@ Provide a quick video proving:
 
 ### Network Diagram
 
-<img width="1090" height="878" alt="Screenshot 2026-04-13 230223" src="https://github.com/user-attachments/assets/b53a934b-c159-471e-9418-ed30b036c460" />
+<img width="892" height="689" alt="Screenshot 2026-04-14 105045" src="https://github.com/user-attachments/assets/15f2e07c-712f-44cb-b1a8-3a7c14686263" />
 
 ### VMs Used:
 
