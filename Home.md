@@ -1,4 +1,4 @@
-# CHAUNCEY'S ADMINS 🦫🪵 
+# CHAUNCEY'S ADMINS 🪵🦫  
 
 ## Introduction
 Welcome to Chauncey's Admins home page for our System Administration and Network Services (SYS-265) final project. This page will serve as a Table of Contents to make it easier to navigate our project!
