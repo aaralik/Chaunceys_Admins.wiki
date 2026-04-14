@@ -1,4 +1,4 @@
-# RVTM Board
+# Requirements Verification Traceability Matrix (RVTM) Board
 
 | Task | Description | Test |
 | --- | --- | --- |
