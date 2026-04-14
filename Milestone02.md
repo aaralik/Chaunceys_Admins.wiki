@@ -1,5 +1,35 @@
 ### Objectives
 
+### Objectives
+
+GitHub repo should contain the following:
+
+* Incorporation of...
+
+  *  Wiki
+
+  * Issues
+
+  * Labels
+
+  * Milestones
+
+  * Boards
+
+* Build Documentation for each system involved
+
+* Build RVTM that is in progress for each system
+
+* Build a network diagram with relevant details and design
+
+Provide a quick video proving:
+
+* Redundant Linux DHCP works
+* Ansible Controller and nodes are configured
+* Util is domain joined
+* MGMT02 configured
+* Reference Updated Network Diagram
+* All Team Members present on their GitHub repo portions referencing their features listed above
 
 
 ### Network Diagram
