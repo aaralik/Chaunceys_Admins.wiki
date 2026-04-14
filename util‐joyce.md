@@ -32,4 +32,20 @@ Following that, we should now be able to locate chauncey.local and join our util
 
 <img width="798" height="798" alt="image" src="https://github.com/user-attachments/assets/f1da5f80-9969-4d96-89eb-9d50d5ba6126" />
 
-Now we should have completely configured util with the base configurations and joined the machine to our Active Directory domain. 
+Now we should have completely configured the util with the base configurations and joined the machine to our Active Directory domain. 
+
+***
+
+# SSH
+
+We also had to enable ssh on our local domain machines, and below you can see the commands required to enable ssh on our util machine:
+
+`systemctl enable ssh`
+
+`systemctl start ssh`
+
+<img width="1362" height="784" alt="image" src="https://github.com/user-attachments/assets/e9849ade-6929-4127-85b3-2644664617be" />
+
+In the screenshot above, you can see the command to check the status of the ssh service.
+
+***
