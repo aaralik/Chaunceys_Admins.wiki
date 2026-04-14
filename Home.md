@@ -25,19 +25,24 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 |[dfs01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs01%E2%80%90joyce)   |?   |Primary File and Storage Services   |
 |[dfs02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs02%E2%80%90joyce)   |?   |Secondary File and Storage Services   |
 
+## 🪵🪵🪵🪵🪵🪵Table of Contents 🪵🪵🪵🪵🪵🪵
 
 
-# [RVTM](https://github.com/aaralik/Chaunceys_Admins/wiki/Chauncey's-Admins-Final-Project)
+
+### [RVTM](https://github.com/aaralik/Chaunceys_Admins/wiki/RVTM)
+
+* This RVTM Board shows our project requirements and their corresponding verification tests.
 
 ***
 
-## Milestone 1:
-- <img width="607" height="638" alt="image" src="https://github.com/user-attachments/assets/a4c2d615-1892-4e59-af0c-a3354ae088e8" />
-* [Firewall](https://github.com/aaralik/Chaunceys_Admins/wiki/fw01‐joyce-configuration)
-* [Active Directory](https://github.com/aaralik/Chaunceys_Admins/wiki/DC1-&-DC2)
-* [Management Config](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01&mgmt02_configs) & [Management Tools](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt1-&-mgmt2-Tools-Set-up)
-* [Workstation Config](https://github.com/aaralik/Chaunceys_Admins/wiki/w01&w02_configuration)
+### [Milestone 1](:
+* Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards
+* Routing works (systems can talk to one another and route to the internet)
+* Domain users are created
+* Domain joined wks1, wks2
+* Redundant ADDS (this means that either can be down and that domain services are still provided)
+* Documentation provided for each machine
+* Creating a network diagram with relevant details
 
-
-## Milestone 2:
+### Milestone 2:
 - <img width="788" height="827" alt="image" src="https://github.com/user-attachments/assets/c255e528-a81c-4ae6-887d-6c2c7f47581a" />
