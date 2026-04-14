@@ -5,7 +5,7 @@
 # 🍁 [[RVTM]]
 # 🪵 [[Project Board]]
 # 🌳 [[Milestone01]]
-# 🍂 [[Milestone 2]]
-# 🌊 [[Milestone 3]]
+# 🍂 [[Milestone02]]
+# 🌊 [[Milestone03]]
 
 </details>
