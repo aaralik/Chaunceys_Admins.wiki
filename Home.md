@@ -1,10 +1,17 @@
-Welcome to Chaunceys Admins' home page for our SYS-265 final project! 
+# CHAUNCEY'S ADMINS 🦫🪵 
 
-This page will serve as a Table of Contents to make it easier to navigate our project! 
+## Introduction
+Welcome to Chauncey's Admins home page for our System Administration and Network Services (SYS-265) final project. This page will serve as a Table of Contents to make it easier to navigate our project!
+
+## Project Overview
+
+The goal of this project is to build a medium-sized enterprise from scratch for a client over a period of some weeks. Our team will demonstrate our integration efforts to a client manager as part of user acceptance testing in a series of milestones.
 
 ***
 
-# [Introduction](https://github.com/aaralik/Chaunceys_Admins/wiki/Chauncey's-Admins-Final-Project)
+
+
+# [RVTM](https://github.com/aaralik/Chaunceys_Admins/wiki/Chauncey's-Admins-Final-Project)
 
 ***
 
