@@ -54,10 +54,10 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 
 ### [Milestone03](https://github.com/aaralik/Chaunceys_Admins/wiki/Milestone03)
 
-• Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones and Boards
-• Docker service is deployed
-• DFS based profiles
-• Ansible Services
-• Ansible Users
-• Group Policy completed
-• Final Documentation Complete
+* Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones and Boards
+* Docker service is deployed
+* DFS based profiles
+* Ansible Services
+* Ansible Users
+* Group Policy completed
+* Final Documentation Complete
