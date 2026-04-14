@@ -12,7 +12,7 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 |Name   |IP Address   |Description   |
 |---|---|---|
 |fw01-joyce   |WAN: 10.0.17.200 &  LAN: 172.16.1.2 |pFsense Firewall   |
-|mgmt01-joyce   |LAN: 172.16.1.14   |Windows Server Management GUI   |
+|[mgmt01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01%E2%80%90joyce)   |LAN: 172.16.1.14   |Windows Server Management GUI   |
 |mgmt02-joyce   |LAN: 172.16.1.151   |Ubuntu Administrative tools, Ansible Controller   |
 |dc01-joyce   |LAN: 172.16.1.13   |Primary Active Directory Domain Services   |
 |dc02-joyce   |LAN: 172.16.1.14   |Redundant Active Directory Domain Services   |
