@@ -13,17 +13,17 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 |---|---|---|
 |[fw01-joyce]   |WAN: 10.0.17.200 &  LAN: 172.16.1.2 |pFsense Firewall   |
 |[mgmt01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01%E2%80%90joyce)   |LAN: 172.16.1.14   |Windows Server Management GUI   |
-|[mgmt02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02)   |LAN: 172.16.1.151   |Ubuntu Administrative tools, Ansible Controller   |
-|[dc01-joyce]   |LAN: 172.16.1.13   |Primary Active Directory Domain Services   |
-|[dc02-joyce]   |LAN: 172.16.1.14   |Redundant Active Directory Domain Services   |
-|[wks01-joyce]   |LAN: 172.16.1.100   |Windows Workstation   |
-|[wks02-joyce]  |LAN ?   |Windows Workstation   |
-|[dhcp01-joyce]   |LAN: 172.16.1.10   |Primary DHCP Role   |
-|[dhcp02-joyce]   |LAN: 172.16.1.11   |Redundant DHCP Role   |
-|[util-joyce]   |LAN: 172.16.1.15   |Receives applications   |
-|[docker-joyce]   |LAN: 172.16.1.5   |Containerized Applications and Services, Blog Website Server   |
-|[dfs01-joyce]   |?   |Primary File and Storage Services   |
-|[dfs02-joyce]   |?   |Secondary File and Storage Services   |
+|[mgmt02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce)   |LAN: 172.16.1.151   |Ubuntu Administrative tools, Ansible Controller   |
+|[dc01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc01%E2%80%90joyce)   |LAN: 172.16.1.13   |Primary Active Directory Domain Services   |
+|[dc02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc02%E2%80%90joyce)   |LAN: 172.16.1.14   |Redundant Active Directory Domain Services   |
+|[wks01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01%E2%80%90joyce)   |LAN: 172.16.1.100   |Windows Workstation   |
+|[wks02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02%E2%80%90joyce)  |LAN ?   |Windows Workstation   |
+|[dhcp01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp01%E2%80%90joyce)   |LAN: 172.16.1.10   |Primary DHCP Role   |
+|[dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp02%E2%80%90joyce)   |LAN: 172.16.1.11   |Redundant DHCP Role   |
+|[util-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce)   |LAN: 172.16.1.15   |Receives applications   |
+|[docker-joyce](   |LAN: 172.16.1.5   |Containerized Applications and Services, Blog Website Server   |
+|[dfs01-joyce](   |?   |Primary File and Storage Services   |
+|[dfs02-joyce](   |?   |Secondary File and Storage Services   |
 
 
 
