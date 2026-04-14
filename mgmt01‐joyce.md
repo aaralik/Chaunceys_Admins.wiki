@@ -21,7 +21,7 @@ Ethernet > Properties > IPv4 Properties
 
 ## Account Creation
 
-We renamed my by PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > mgmt01-joyce"
+We renamed our PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > mgmt01-joyce"
 
 Moving on, we made a new admin account by navigating to "lusrmgr.msc" and then following this go to Users and right click to make a New User and then add a user name of "chauncey". Make sure to set a password and choose "Password Never Expires". After that, go to "Groups" and add the "chauncey" user into the Administrator's group. We made a few more accounts which are chauncey-adm, chauncey-user, chauncey-da etc.
 
