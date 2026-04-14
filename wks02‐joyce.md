@@ -13,7 +13,7 @@ Since we are using a Windows OS version 11, I navigated to "View Network Connect
 
 * Before DHCP: 172.16.1.102
 
-* After DHCP: ?
+* After DHCP: 172.16.1.101
 
 * Default Gateway: 172.16.1.2
 
