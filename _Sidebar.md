@@ -1,5 +1,3 @@
-<details open>
-
 # 🦫 [[Home]]
 # 🌲 [[Devices]]
 # 🍁 [[RVTM]]
@@ -7,5 +5,3 @@
 # 🌳 [[Milestone01]]
 # 🍂 [[Milestone02]]
 # 🌊 [[Milestone03]]
-
-</details>
