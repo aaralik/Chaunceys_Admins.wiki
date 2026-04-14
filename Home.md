@@ -7,7 +7,23 @@ Welcome to Chauncey's Admins home page for our System Administration and Network
 
 The goal of this project is to build a medium-sized enterprise from scratch for a client over a period of some weeks. Our team will demonstrate our integration efforts to a client manager as part of user acceptance testing in a series of milestones.
 
-***
+## 🦫 🦫 🦫 🦫🦫 🦫  List of VMs 🦫 🦫 🦫 🦫 🦫 🦫 
+
+|Name   |IP Address   |Description   |
+|---|---|---|
+|fw01-joyce   |WAN: 10.0.17.200 &  LAN: 172.16.1.2 |pFsense Firewall   |
+|mgmt01-joyce   |LAN: 172.16.1.14   |Windows Server Management GUI   |
+|mgmt02-joyce   |LAN: 172.16.1.151   |Ubuntu Administrative tools, Ansible Controller   |
+|dc01-joyce   |LAN: 172.16.1.13   |Primary Active Directory Domain Services   |
+|dc02-joyce   |LAN: 172.16.1.14   |Redundant Active Directory Domain Services   |
+|wks01-joyce   |LAN: 172.16.1.100   |Windows Workstation   |
+|wks02-joyce   |LAN ?   |Windows Workstation   |
+|dhcp01-joyce   |LAN: 172.16.1.10   |Primary DHCP Role   |
+|dhcp02-joyce   |LAN: 172.16.1.11   |Redundant DHCP Role   |
+|util-joyce   |LAN: 172.16.1.15   |Receives applications   |
+|docker-joyce   |LAN: 172.16.1.5   |Containerized Applications and Services, Blog Website Server   |
+|dfs01-joyce   |?   |Primary File and Storage Services   |
+|dfs02-joyce   |?   |Secondary File and Storage Services   |
 
 
 
