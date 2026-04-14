@@ -15,7 +15,7 @@ This documentation will focus entirely on setting up the tools we will use on mg
 
 * Default Gateway: 172.16.1.2
 
-- First step is going to be going to the server manager and installing the tools needed. 
+First step is going to be going to the server manager and installing the tools needed. 
 
 Server manager > manage > add roles and features > features (select the same from below)
 
