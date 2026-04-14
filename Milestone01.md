@@ -36,7 +36,7 @@ Provide a quick video proving:
 
 <img width="1090" height="878" alt="Screenshot 2026-04-13 230223" src="https://github.com/user-attachments/assets/b53a934b-c159-471e-9418-ed30b036c460" />
 
-### VMs Used
+### VMs Used:
 
 * [fw01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/fw01%E2%80%90joyce)
 * [mgmt01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01%E2%80%90joyce)
