@@ -35,7 +35,7 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 
 ***
 
-### [Milestone 1](:
+### [Milestone 1](https://github.com/aaralik/Chaunceys_Admins/wiki/Milestone01)
 * Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards
 * Routing works (systems can talk to one another and route to the internet)
 * Domain users are created
@@ -44,5 +44,5 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 * Documentation provided for each machine
 * Creating a network diagram with relevant details
 
-### Milestone 2:
+### [Milestone 2](
 - <img width="788" height="827" alt="image" src="https://github.com/user-attachments/assets/c255e528-a81c-4ae6-887d-6c2c7f47581a" />
