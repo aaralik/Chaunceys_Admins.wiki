@@ -10,7 +10,8 @@ This will be the documentation for one of our Domain Controllers used in our fin
 ***
 ## IP Addresses
 
-LAN: 172.16.1.12
+* LAN: 172.16.1.12
+* Default Gateway: 172.16.1.2
 
 First, configure the IP address of the DC, which can be seen in the screenshots below: 
 
@@ -20,13 +21,11 @@ First, configure the IP address of the DC, which can be seen in the screenshots 
 
 ***
 
-## Hostname
+## Hostname & Domain Joining
 
 Next, we want to change the hostname, which can also be seen in the screenshot below:
 
-**DC01:**
-
-<img width="1012" height="164" alt="image" src="https://github.com/user-attachments/assets/0c7375e6-d900-414a-8077-cf7fa3e6e8e1" />
+<img width="492" height="71" alt="image" src="https://github.com/user-attachments/assets/2aa04c88-365d-432f-9252-b35565424fa8" />
 
 ***
 
