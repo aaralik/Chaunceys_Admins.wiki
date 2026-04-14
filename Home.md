@@ -45,7 +45,12 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 * Creating a network diagram with relevant details
 
 ### [Milestone02](https://github.com/aaralik/Chaunceys_Admins/wiki/Milestone02)
-- <img width="788" height="827" alt="image" src="https://github.com/user-attachments/assets/c255e528-a81c-4ae6-887d-6c2c7f47581a" />
+* Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards
+* Redundant Linux DHCP works
+* Ansible Controller and nodes are configured
+* Util is domain-joined
+* MGMT02 configured 
+* Documentation Updated
 
 ### [Milestone03](https://github.com/aaralik/Chaunceys_Admins/wiki/Milestone03)
 
