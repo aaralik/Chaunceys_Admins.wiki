@@ -7,7 +7,7 @@ Welcome to Chauncey's Admins home page for our System Administration and Network
 
 The goal of this project is to build a medium-sized enterprise from scratch for a client over a period of some weeks. Our team will demonstrate our integration efforts to a client manager as part of user acceptance testing in a series of milestones.
 
-## 🦫 🦫 🦫 🦫🦫 🦫  List of VMs 🦫 🦫 🦫 🦫 🦫 🦫 
+## 🦫 🦫 🦫 🦫🦫 🦫  Final Project VMs 🦫 🦫 🦫 🦫 🦫 🦫 
 
 |Name   |IP Address   |Description   |
 |---|---|---|
