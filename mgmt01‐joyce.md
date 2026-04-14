@@ -11,9 +11,23 @@ This documentation will focus entirely on setting up the tools we will use on mg
 ***
 ## IP Address:
 
+Ethernet > Properties > IPv4 Properties
+
 * LAN IP: 172.16.1.14
 
 * Default Gateway: 172.16.1.2
+
+***
+
+## Account Creation
+
+We renamed my by PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > mgmt01-joyce"
+
+Moving on, we made a new admin account by navigating to "lusrmgr.msc" and then following this go to Users and right click to make a New User and then add a user name of "chauncey". Make sure to set a password and choose "Password Never Expires". After that, go to "Groups" and add the "chauncey" user into the Administrator's group. We made a few more accounts which are chauncey-adm, chauncey-user, chauncey-da etc.
+
+***
+
+## Server Manager Setup
 
 First step is going to be going to the server manager and installing the tools needed. 
 
