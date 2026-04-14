@@ -1,7 +1,5 @@
 ### Objectives
 
-### Objectives
-
 GitHub repo should contain the following:
 
 * Incorporation of...
