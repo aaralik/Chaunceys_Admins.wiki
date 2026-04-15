@@ -1,51 +1,95 @@
-# Configuration for Util:
+# util 🧰 
 
-When booting up the util machine for the first time, we need to create a new local user and configure the IP address to ensure internet access. 
-
-Util is running RockyOS, so all configurations will be done using Linux commands. 
-
-We first have to create a local user on the machine. We did this by following the commands listed below: 
-
-* `sudo useradd -m chauncey`
-
-* `sudo passwd chauncey`
-
-* `sudo usermod -aG wheel chauncey` - What this command does is add our newly created user as an admin on the machine. 
-
-After all those commands are complete, we need to configure the IP address of the util machine. To configure IP on the util box, navigate to `/etc/netplan/` and edit the netplan configuration file, `50-cloud-init.yaml`. Our configuration for util is as follows. 
-
-<img width="650" height="258" alt="image" src="https://github.com/user-attachments/assets/39620e61-8b38-48ad-8243-ba35d0c99608" />
-
-With our IP configured, we have now completed our full base setup for the util machine. 
+This documentation will focus on setting up our util machine which will be used for running applications.
 
 ***
 
-# Domain Joining
+## Network Adapters:
 
-Next, we need to join our util machine to our domain (chauncey.local). To do this, we want to install realmd, which will be used to perform the domain joining of util. 
+* LAN
 
-I started by running the command seen below to install the tools needed to join util to the chauncey.local domain. 
+***
+## IP Address:
 
-<img width="1724" height="30" alt="image" src="https://github.com/user-attachments/assets/da2a5de8-a347-47ee-8871-24e177e52753" />
+* LAN IP: 172.16.1.15
 
-Following that, we should now be able to locate chauncey.local and join our util machine to our domain, as seen in the screenshot below. 
+* Default Gateway: 172.16.1.2
 
-<img width="798" height="798" alt="image" src="https://github.com/user-attachments/assets/f1da5f80-9969-4d96-89eb-9d50d5ba6126" />
+Locate to the /etc/netplan directory and add the following configurations:
 
-Now we should have completely configured the util with the base configurations and joined the machine to our Active Directory domain. 
+<img width="569" height="305" alt="image" src="https://github.com/user-attachments/assets/ffc31c06-29d8-48fb-8b34-f8bb395475d9" />
+
+Don't forget to `sudo netplan apply` and now when you type `ip a` you should be all set!
+
+<img width="656" height="282" alt="image" src="https://github.com/user-attachments/assets/d0cb5e14-2d9b-42f6-8ec0-1a07824454bb" />
 
 ***
 
-# SSH
+## Account Creation
 
-We also had to enable ssh on our local domain machines, and below you can see the commands required to enable ssh on our util machine:
+`passwd`
 
-`systemctl enable ssh`
+`sudo adduser chauncey` (will be asked for a password setup)
 
-`systemctl start ssh`
+`sudo usermod -aG sudo chauncey`
 
-<img width="1362" height="784" alt="image" src="https://github.com/user-attachments/assets/e9849ade-6929-4127-85b3-2644664617be" />
+`sudo hostnamectl set-hostname util-joyce`
 
-In the screenshot above, you can see the command to check the status of the ssh service.
+`exit` (you can see if the changes applied!)
 
-***
+We have to update the hostname in the hosts file:
+
+`cd /etc/`
+
+`sudo vi hosts`
+
+`i`
+
+You will need to replace the `127.0.1.1 ubuntu` with `127.0.1.1 util-joyce`.
+
+## Domain Joining util:
+
+Installing the following to domain join util:
+
+```
+sudo apt-get update
+sudo realm discover chauncey.local
+sudo apt-get install realmd samba samba-common oddjob oddjob-mkhomedir sssd sssd-tools adcli libnss-sss libpam-sss
+sudo realm join chauncey.local
+realm list
+```
+
+<img width="1724" height="30" alt="image" src="https://github.com/user-attachments/assets/14e3982d-8f37-4e68-872c-667bbcefeffb" />
+
+Now util is domain joined and here is what it looks like:
+
+<img width="531" height="370" alt="image" src="https://github.com/user-attachments/assets/6565bc83-af92-48be-b6fe-2fead934910c" />
+
+## Preparing util for Ansible
+
+Navigate to ``sudo vi /etc/ssh/sshd_config`` to disable remote root SSH and apply this change:
+
+<img width="262" height="74" alt="image" src="https://github.com/user-attachments/assets/a4df8eb0-d6af-4883-9170-2c6d810888b2" />
+
+```
+sudo systemctl enable ssh
+sudo systemctl start ssh
+sudo systemctl statuts ssh (should be running now!)
+sudo apt-get update
+```
+
+## Adding a deployer account
+
+We used the following commands below to create a deployer account for Ansible
+
+```
+sudo useradd deployer
+sudo passwd deployer
+sudo usermod -aG sudo deployer
+cd /etc/sudoers.d
+sudo nano sys265
+```
+
+Inside the sys265 file here is the information you can find:
+
+<img width="601" height="69" alt="image" src="https://github.com/user-attachments/assets/f4e19117-d87b-40fe-a6f2-b52674f311a5" />
