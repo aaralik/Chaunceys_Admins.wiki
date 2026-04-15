@@ -1,27 +1,114 @@
-## dhcp01
+# dhcp02 🌙  
 
----
+This documentation will focus on setting up dynamic host configuration protocol for workstations to have dynamic IP assignments rather than static. There is a similar machine called dhcp01 which works in keeping a redundant dhcp environment.
 
-- First thing we need to do on this Ubuntu Server is to add a new local admin
+***
 
+## Network Adapters:
+
+* LAN
+
+***
+## IP Address:
+
+* LAN IP: 172.16.1.11
+
+* Default Gateway: 172.16.1.2
+
+Locate to the /etc/netplan directory and add the following configurations:
+
+<img width="564" height="316" alt="image" src="https://github.com/user-attachments/assets/e5bbd2b7-589e-4d05-ba15-b92bdaa44caa" />
+
+Don't forget to `sudo netplan apply` and now when you type `ip a` you should be all set!
+
+<img width="651" height="290" alt="image" src="https://github.com/user-attachments/assets/6d27b0f6-c242-4082-a32c-e117c0083038" />
+
+***
+
+## Account Creation
+
+`passwd`
+
+`sudo adduser chauncey` (will be asked for a password setup)
+
+`sudo usermod -aG sudo chauncey`
+
+`sudo hostnamectl set-hostname dhcp02-joyce`
+
+`exit` (you can see if the changes applied!)
+
+We have to update the hostname in the hosts file:
+
+`cd /etc/`
+
+`sudo vi hosts`
+
+`i`
+
+You will need to replace the `127.0.1.1 ubuntu` with `127.0.1.1 dhcp02-joyce`.
+
+## Domain Joining dhcp02:
+
+Installing the following to domain join dhcp02:
 
 ```
-sudo adduser chauncey-loc
-sudo usermod -aG adm chauncey-loc
-sudo usermod -aG sudo chauncey-loc
+sudo apt-get update
+sudo realm discover chauncey.local
+sudo apt-get install realmd samba samba-common oddjob oddjob-mkhomedir sssd sssd-tools adcli libnss-sss libpam-sss
+sudo realm join chauncey.local
+realm list
 ```
-- Once we have added out adm user we can now create the network configs via modifying/creating a installer-config.yaml
 
-`sudo vi 00-installer-config.yaml`
-<img width="561" height="351" alt="image" src="https://github.com/user-attachments/assets/5cec0c6d-0084-4bde-aa52-3edb16e2070b" />
+Now dhcp01 is domain joined and here is what it looks like:
 
-- To make sure there are no issues with Syntax run `sudo netplan apply`
+<img width="545" height="364" alt="image" src="https://github.com/user-attachments/assets/5b7a9e88-c538-4dd9-a25c-a3ab0ac98e21" />
 
-Now we are able to go and change our hostname `sudo vi /etc/hostname`
-- <img width="539" height="64" alt="image" src="https://github.com/user-attachments/assets/1e242bbd-3777-444d-b88f-bdeea1694443" />
+## Setting up DHCP on dhcp02
 
-- We also have to modify `sudo vi /etc/cloud/cloud.cfg` so that our hostname is preserved.
-<img width="755" height="52" alt="image" src="https://github.com/user-attachments/assets/4b916aac-2b60-4b87-8c53-95a4adfbc15a" />
+Run the following commands in order to setup dhcp:
 
+```
+sudo apt-get install isc-dhcp-server
+sudo mv /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.og
+sudo nano /etc/dhcp/dhcpd.conf
+```
+Here is the link to our dhpcd.conf [file](https://github.com/aaralik/Chaunceys_Admins/blob/main/dhcpd.conf)
 
+Following this, do `sudo nano /etc/default/isc-dhcp-server`:
 
+<img width="147" height="47" alt="image" src="https://github.com/user-attachments/assets/b73bec04-41a8-4712-9371-7bd37870ef55" />
+
+```
+sudo systemctl enable isc-dhcp-server
+sudo systemctl start isc-dhcp-server
+sudo systemctl status isc-dhcp-server
+```
+
+## Preparing dhcp02 for Ansible
+
+Navigate to ``sudo vi /etc/ssh/sshd_config`` to disable remote root SSH and apply this change:
+
+<img width="262" height="74" alt="image" src="https://github.com/user-attachments/assets/a4df8eb0-d6af-4883-9170-2c6d810888b2" />
+
+```
+sudo systemctl enable ssh
+sudo systemctl start ssh
+sudo systemctl statuts ssh (should be running now!)
+sudo apt-get update
+```
+
+## Adding a deployer account
+
+We used the following commands below to create a deployer account for Ansible
+
+```
+sudo useradd deployer
+sudo passwd deployer
+sudo usermod -aG sudo deployer
+cd /etc/sudoers.d
+sudo nano sys265
+```
+
+Inside the sys265 file here is the information you can find:
+
+<img width="616" height="70" alt="image" src="https://github.com/user-attachments/assets/dcb2af58-659e-4e09-8474-e857a9890c04" />
