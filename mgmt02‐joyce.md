@@ -134,3 +134,8 @@ Start-Service sshd
 Set-Service -Name sshd -StartupType Automatic
 Get-Service sshd
 ```
+
+## Ansible inventory.txt
+
+This is the syntax of the inventory.txt file. 
+
