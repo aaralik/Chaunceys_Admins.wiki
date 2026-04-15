@@ -107,9 +107,30 @@ Inside the sys265 file here is the information you can find:
 
 <img width="611" height="122" alt="image" src="https://github.com/user-attachments/assets/56639bc4-aa85-43ed-8ee8-3a06c51e3684" />
 
+Also make sure that your deployer account has a home directory if not input the following commands
+
+```
+sudo mkdir -p /home/deployer
+sudo chown -R deployer:deployer /home/deployer
+```
+
 ## Creating an RSA Keypair
 
 `ssh-keygen -t rsa -C "sys265"`
 
-- Now that out 
+Now that our key is made we can now copy it to each of out computers that are going to be using ansible
 
+`ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname`
+
+---
+
+## Installing SSH 
+
+On Windows we need to now make sure that SSH is installed and running 
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType Automatic
+Get-Service sshd
+```
