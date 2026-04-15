@@ -28,3 +28,13 @@ Next, we want to change the hostname, which can also be seen in the screenshot b
 Now, we are going to start installing our Active Directory Services on DC02 using the commands in the screenshot below:
 
 <img width="1486" height="298" alt="image" src="https://github.com/user-attachments/assets/577b5759-7663-4669-ac16-b869ea3db9ae" />
+
+## Milestone02~~
+
+To prepare mgmt01 for Ansible, we had to allow SSH on this device. We ran the following commands in PowerShell for it to take place:
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType Automatic
+```
