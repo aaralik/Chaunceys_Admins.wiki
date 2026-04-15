@@ -59,7 +59,7 @@ sudo realm join chauncey.local
 realm list
 ```
 
-Now dhcp01 is domain joined and here is what it looks like:
+Now dhcp02 is domain joined and here is what it looks like:
 
 <img width="545" height="364" alt="image" src="https://github.com/user-attachments/assets/5b7a9e88-c538-4dd9-a25c-a3ab0ac98e21" />
 
