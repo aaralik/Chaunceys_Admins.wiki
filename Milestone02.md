@@ -40,7 +40,7 @@ Provide a quick video proving:
 * [mgmt01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01%E2%80%90joyce#milestone02)
 * [mgmt02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce)
 * [dc01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc01%E2%80%90joyce#milestone02)
-* [dc02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc02%E2%80%90joyce)
+* [dc02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc02%E2%80%90joyce#milestone02)
 * [wks01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01%E2%80%90joyce)
 * [wks02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02%E2%80%90joyce)
 * [dhcp01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp101%E2%80%90joyce)
