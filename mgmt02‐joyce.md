@@ -109,4 +109,7 @@ Inside the sys265 file here is the information you can find:
 
 ## Creating an RSA Keypair
 
-WIP
+`ssh-keygen -t rsa -C "sys265"`
+
+- Now that out 
+
