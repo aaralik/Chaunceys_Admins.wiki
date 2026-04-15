@@ -19,6 +19,8 @@ Ethernet > Properties > IPv4 Properties
 
 ***
 
+## Milestone01~~
+
 ## Account Creation
 
 We renamed our PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > mgmt01-joyce"
@@ -112,3 +114,20 @@ Now, you should be able to add our DNS server to the IP configuration of the oth
 <img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/35998995-c7a6-41cc-a030-9397b603c3aa" />
 
 With that, we have successfully configured our DNS server through mgmt01-joyce!!!
+
+## Milestone02~~
+
+To prepare mgmt01 for Ansible, we had to allow SSH on this device. We ran the following commands in PowerShell for it to take place:
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType Automatic
+```
+
+Now it should appear in Services as "OpenSSH SSH Server"
+<img width="465" height="66" alt="image" src="https://github.com/user-attachments/assets/d5ee15a7-6f43-45b1-9dec-7bccbe3693e9" />
+
+Later, when the dhcp01-joyce, dhcp02-joyce, and util-joyce was setup, we added PTR records for them in DNS Manager and a screenshot of this can be found below:
+
+<img width="887" height="245" alt="image" src="https://github.com/user-attachments/assets/0ad52835-492c-4be1-85a1-9d0e858cc49d" />
