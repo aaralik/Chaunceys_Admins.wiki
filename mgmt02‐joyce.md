@@ -85,8 +85,28 @@ Navigate to ``sudo vi /etc/ssh/sshd_config`` to disable remote root SSH and appl
 <img width="262" height="74" alt="image" src="https://github.com/user-attachments/assets/a4df8eb0-d6af-4883-9170-2c6d810888b2" />
 
 ```
-service ssh restart
-service ssh start
 sudo systemctl enable ssh
+sudo systemctl start ssh
+sudo systemctl status ssh
 sudo apt-get update
 ```
+
+## Adding a deployer account
+
+We used the following commands below to create a deployer account for Ansible:
+
+```
+sudo useradd deployer
+sudo passwd deployer
+sudo usermod -aG sudo deployer
+cd /etc/sudoers.d
+sudo nano sys265
+```
+
+Inside the sys265 file here is the information you can find:
+
+<img width="611" height="122" alt="image" src="https://github.com/user-attachments/assets/56639bc4-aa85-43ed-8ee8-3a06c51e3684" />
+
+## Creating an RSA Keypair
+
+WIP
