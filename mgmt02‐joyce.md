@@ -141,3 +141,14 @@ This is the syntax of the inventory.txt file.
 
 <img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
 
+## Troubleshooting 
+
+- When we created deployer accounts and added them a home directory manually it was incorrect, and not the proper way to do it. So the correct way to do it is the following 
+
+```
+sudo useradd -m deployer 
+sudo passwd deployer
+sudo usermod -aG sudo deployer
+```
+
+This will allow for much more then previously because now you have a home directory.
