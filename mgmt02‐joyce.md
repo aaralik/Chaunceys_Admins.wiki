@@ -139,3 +139,5 @@ Get-Service sshd
 
 This is the syntax of the inventory.txt file. 
 
+<img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
+
