@@ -1,6 +1,6 @@
 # docker01-joyce 🐋 
 
-This documentation will focus on setting up dynamic host configuration protocol for workstations to have dynamic IP assignments rather than static. There is a similar machine called dhcp02 which works in keeping a redundant dhcp environment.
+Docker is an open platform for developing, shipping, and running applications. Docker enables you to separate your applications from your infrastructure.
 
 ***
 
