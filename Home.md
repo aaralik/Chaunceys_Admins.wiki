@@ -22,11 +22,10 @@ The goal of this project is to build a medium-sized enterprise from scratch for 
 |[dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp02%E2%80%90joyce)   |LAN: 172.16.1.11   |Redundant DHCP Role   |
 |[util-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce)   |LAN: 172.16.1.15   |Receives applications   |
 |[docker01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/docker01%E2%80%90joyce)   |LAN: 172.16.1.5   |Containerized Applications and Services, Blog Website Server   |
-|[dfs01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs01%E2%80%90joyce)   |172.16.1.103   |Primary File and Storage Services   |
-|[dfs02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs02%E2%80%90joyce)   |172.16.1.104   |Secondary File and Storage Services   |
+|[dfs01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs01%E2%80%90joyce)   |LAN: 172.16.1.103   |Primary File and Storage Services   |
+|[dfs02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs02%E2%80%90joyce)   |LAN: 172.16.1.104   |Secondary File and Storage Services   |
 
 ## 🪵🪵🪵🪵🪵🪵Table of Contents 🪵🪵🪵🪵🪵🪵
-
 
 
 ### [RVTM](https://github.com/aaralik/Chaunceys_Admins/wiki/RVTM)
