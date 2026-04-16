@@ -95,3 +95,13 @@ Inside the sys265 file here is the information you can find:
 <img width="601" height="69" alt="image" src="https://github.com/user-attachments/assets/f4e19117-d87b-40fe-a6f2-b52674f311a5" />
 
 ***
+
+## Moonbuggy 
+
+In the screenshots below, you can see the actual application we installed running on the util system. 
+
+<img width="2570" height="1570" alt="image" src="https://github.com/user-attachments/assets/4e3e7d24-069f-4e98-b24c-eb71970d6bf0" />
+
+<img width="2564" height="1612" alt="image" src="https://github.com/user-attachments/assets/f97bb1f8-c281-4253-9c47-f97e61b00e90" />
+
+***
