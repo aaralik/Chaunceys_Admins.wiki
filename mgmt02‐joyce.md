@@ -124,31 +124,8 @@ Now that our key is made we can now copy it to each of out computers that are go
 
 ---
 
-## Installing SSH 
-
-On Windows we need to now make sure that SSH is installed and running 
-
-```
-Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
-Start-Service sshd
-Set-Service -Name sshd -StartupType Automatic
-Get-Service sshd
-```
-
 ## Ansible inventory.txt
 
 This is the syntax of the inventory.txt file. 
 
 <img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
-
-## Troubleshooting 
-
-- When we created deployer accounts and added them a home directory manually it was incorrect, and not the proper way to do it. So the correct way to do it is the following 
-
-```
-sudo useradd -m deployer 
-sudo passwd deployer
-sudo usermod -aG sudo deployer
-```
-
-This will allow for much more then previously because now you have a home directory.
