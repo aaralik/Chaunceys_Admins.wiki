@@ -143,3 +143,18 @@ This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping 
 This is the syntax for our playbook which is held in moonbuggy.yml
 
 To run this playbook we can use the command `ansible-playbook -i inventory.txt moonbuggy.yml -k -K`
+
+## Troubleshooting 
+
+During our installation of ansible and creation of deployer accounts we created them using the command `useradd deployer` this command however does not create a home directory for the user 
+
+In order for our deployer account to have a home dir we have to do the following on all machines with bad deployer accounts 
+
+```
+sudo userdel deployer
+sudo useradd -m deployer
+sudo passwd deployer 
+sudo usermod -aG sudo deployer 
+
+```
+After that all deployers will have a home directory
