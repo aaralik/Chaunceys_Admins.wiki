@@ -6,7 +6,7 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or DHCP2, and run ipconfig /release and /renew from W1. | [Test2](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [Test3] (https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
+| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | 
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to help meet other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | [Test4] (https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
