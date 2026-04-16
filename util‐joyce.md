@@ -93,3 +93,5 @@ sudo nano sys265
 Inside the sys265 file here is the information you can find:
 
 <img width="601" height="69" alt="image" src="https://github.com/user-attachments/assets/f4e19117-d87b-40fe-a6f2-b52674f311a5" />
+
+***
