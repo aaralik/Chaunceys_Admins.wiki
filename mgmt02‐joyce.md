@@ -144,7 +144,7 @@ This is the syntax for our playbook which is held in moonbuggy.yml
 
 To run this playbook we can use the command `ansible-playbook -i inventory.txt moonbuggy.yml -k -K`
 
-Through this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/util‐joyce#moonbuggy), you can see moonbuggy actually running on the util box.
+**Through this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/util‐joyce#moonbuggy), you can see moonbuggy actively running on the util box.**
 
 ## Troubleshooting 
 
