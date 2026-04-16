@@ -129,3 +129,17 @@ Now that our key is made we can now copy it to each of out computers that are go
 This is the syntax of the inventory.txt file. 
 
 <img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
+
+Pings 
+
+This will ping all Linux Boxes `ansible linux -i inventory.txt -m ping`
+
+This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping -u deployer@chauncey.local --ask-pass`
+
+## Ansible Playbook Syntax 
+
+<img width="588" height="387" alt="{D3CBD078-2605-4510-BBFF-485210587951}" src="https://github.com/user-attachments/assets/0d7e58ba-d64b-451e-894b-3df3908aceaa" />
+
+This is the syntax for our playbook which is held in moonbuggy.yml
+
+To run this playbook we can use the command `ansible-playbook -i inventory.txt moonbuggy.yml -k -K`
