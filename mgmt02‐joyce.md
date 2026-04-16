@@ -118,7 +118,7 @@ sudo chown -R deployer:deployer /home/deployer
 
 `ssh-keygen -t rsa -C "sys265"`
 
-Now that our key is made we can now copy it to each of out computers that are going to be using ansible
+Now that our key is made we can now copy it to each of our computers that are going to be using ansible
 
 `ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname`
 
