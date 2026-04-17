@@ -83,7 +83,7 @@ sudo apt-get update
 We used the following commands to create a deployer account for Ansible.
 
 ```
-sudo useradd deployer
+sudo useradd -m deployer (run with -m so that the deployer account can have a home directory.)
 sudo passwd deployer
 sudo usermod -aG sudo deployer
 cd /etc/sudoers.d
@@ -98,10 +98,16 @@ Inside the sys265 file, here is the information you can find:
 
 ## Moonbuggy 
 
-In the screenshots below, you can see the Moonbuggy application we installed with [Ansible](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02‐joyce#ansible-on-mgmt02-joyce) actively running on the util system. 
+In the screenshots below, you can see the Moonbuggy application we installed with [Ansible](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce#ansible-playbook-syntax) actively running on the util system. 
 
-<img width="2570" height="1570" alt="image" src="https://github.com/user-attachments/assets/4e3e7d24-069f-4e98-b24c-eb71970d6bf0" />
+To run the game application, all you will need to type is `moon-buggy`
 
-<img width="2564" height="1612" alt="image" src="https://github.com/user-attachments/assets/f97bb1f8-c281-4253-9c47-f97e61b00e90" />
+<img width="1243" height="1076" alt="image" src="https://github.com/user-attachments/assets/b5f6be87-373e-4242-869e-627a89f2f198" />
 
-***
+This is what it looks like when playing the game. You will need to use the spacebar.
+
+<img width="1752" height="794" alt="image" src="https://github.com/user-attachments/assets/8a5ffe08-ec3e-418c-9e60-e1097fca7778" />
+
+Here is our account "joe" on the scoreboard:
+
+<img width="504" height="569" alt="image" src="https://github.com/user-attachments/assets/d1a8966d-ad2b-498e-93c3-23c6d9b8af54" />
