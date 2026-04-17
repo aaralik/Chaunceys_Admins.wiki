@@ -12,7 +12,7 @@ This will be the documentation for one of our Domain Controllers used in our fin
 * LAN: 172.16.1.13
 * Default Gateway: 172.16.1.2
 
-First, configure the IP address of the DC, which can be seen in the screenshots below:
+First, configure the IP address of the DC02, which can be seen in the screenshots below:
 <img width="724" height="139" alt="image" src="https://github.com/user-attachments/assets/554f71f8-d081-4566-b1ae-dfc208c6e874" />
 
 For DC02, make sure to set the DNS server to DC01's IP address (172.16.1.12) so we can join it to the domain. Without this, you will not be able to join DC02 to the domain.
