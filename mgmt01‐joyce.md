@@ -125,9 +125,10 @@ Start-Service sshd
 Set-Service -Name sshd -StartupType Automatic
 ```
 
-Now it should appear in Services as "OpenSSH SSH Server"
+Now it should appear in Services as "OpenSSH SSH Server":
+
 <img width="465" height="66" alt="image" src="https://github.com/user-attachments/assets/d5ee15a7-6f43-45b1-9dec-7bccbe3693e9" />
 
 Later, when the dhcp01-joyce, dhcp02-joyce, and util-joyce was setup, we added PTR records for them in DNS Manager and a screenshot of this can be found below:
 
-<img width="887" height="245" alt="image" src="https://github.com/user-attachments/assets/0ad52835-492c-4be1-85a1-9d0e858cc49d" />
+<img width="911" height="347" alt="image" src="https://github.com/user-attachments/assets/413fcad5-48ad-49c6-a963-2458f6cef04c" />
