@@ -43,7 +43,7 @@ Now, we are going to start installing our Active Directory Services on DC01 usin
 
 ## Milestone02~~
 
-To prepare mgmt01 for Ansible, we had to allow SSH on this device. We ran the following commands in PowerShell for it to take place:
+To prepare dc01 for Ansible, we had to allow SSH on this device. We ran the following commands in PowerShell for it to take place:
 
 ```
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
