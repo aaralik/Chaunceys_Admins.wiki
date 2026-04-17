@@ -24,6 +24,7 @@ Don't forget to `sudo netplan apply` and now when you type `ip a` you should be 
 <img width="651" height="290" alt="image" src="https://github.com/user-attachments/assets/6d27b0f6-c242-4082-a32c-e117c0083038" />
 
 ***
+## Milestone02~~
 
 ## Account Creation
 
