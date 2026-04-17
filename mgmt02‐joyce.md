@@ -96,7 +96,7 @@ sudo apt-get update
 We used the following commands below to create a deployer account for Ansible:
 
 ```
-sudo useradd deployer
+sudo useradd -m deployer (the -m is important for the deployer account to have a home directory)
 sudo passwd deployer
 sudo usermod -aG sudo deployer
 cd /etc/sudoers.d
@@ -106,13 +106,6 @@ sudo nano sys265
 Inside the sys265 file here is the information you can find:
 
 <img width="611" height="122" alt="image" src="https://github.com/user-attachments/assets/56639bc4-aa85-43ed-8ee8-3a06c51e3684" />
-
-Also make sure that your deployer account has a home directory if not input the following commands
-
-```
-sudo mkdir -p /home/deployer
-sudo chown -R deployer:deployer /home/deployer
-```
 
 ## Creating an RSA Keypair
 
@@ -130,11 +123,16 @@ This is the syntax of the inventory.txt file.
 
 <img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
 
-Pings 
+## Ansible pings
 
 This will ping all Linux Boxes `ansible linux -i inventory.txt -m ping`
 
+<img width="827" height="643" alt="image" src="https://github.com/user-attachments/assets/b1808da6-aca8-4d8a-9deb-e09d6f7d9665" />
+
 This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping -u deployer@chauncey.local --ask-pass`
+
+<img width="1281" height="490" alt="image" src="https://github.com/user-attachments/assets/c132bc48-b1a6-4f8d-b11b-6570d9652aca" />
+ 
 
 ## Ansible Playbook Syntax 
 
@@ -145,18 +143,3 @@ This is the syntax for our playbook which is held in moonbuggy.yml
 To run this playbook we can use the command `ansible-playbook -i inventory.txt moonbuggy.yml -k -K`
 
 **Through this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/util‐joyce#moonbuggy), you can see moonbuggy actively running on the util box.**
-
-## Troubleshooting 
-
-During our installation of ansible and creation of deployer accounts we created them using the command `useradd deployer` this command however does not create a home directory for the user 
-
-In order for our deployer account to have a home dir we have to do the following on all machines with bad deployer accounts 
-
-```
-sudo userdel deployer
-sudo useradd -m deployer
-sudo passwd deployer 
-sudo usermod -aG sudo deployer 
-
-```
-After that all deployers will have a home directory
