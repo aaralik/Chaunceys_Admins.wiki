@@ -2,13 +2,13 @@
 
 | Task | Description | Test |
 | --- | --- | --- |
-| 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2 and still manage AD and log in via W1 + W2 + MGMT1. | [Milestone 1 Video](https://drive.google.com/file/d/1RCRqWW5vE3Wu7kYMJW_v8XE2VGlrzmMz/view?usp=sharing) |
+| 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2 and still manage AD and log in via W1 + W2 + MGMT1. | [Milestone01 Video](https://drive.google.com/file/d/1RCRqWW5vE3Wu7kYMJW_v8XE2VGlrzmMz/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or DHCP2, and run ipconfig /release and /renew from W1. | [Milestone 2 Video](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
+| 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or DHCP2, and run ipconfig /release and /renew from W1. | [Milestone02 Video](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [Milestone 2 video](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing) |
+| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [Milestone02 video](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to help meet other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | [Milestone 2 Video](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
+| 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to help meet other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | [Milestone02 Video](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2, and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain, and at least one of your Linux systems as well. |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
