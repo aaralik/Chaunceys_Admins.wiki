@@ -17,6 +17,8 @@ Since we are using a Windows OS version 11, I navigated to "View Network Connect
 
 * Default Gateway: 172.16.1.2
 
+## Milestone01~~
+
 ## Account Creation
 
 We renamed our PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > wks02-joyce"
@@ -30,7 +32,7 @@ We then added "chauncey.local" to the domain and created PTR records for it in m
 <img width="352" height="430" alt="image" src="https://github.com/user-attachments/assets/92e07910-e391-47ea-8b31-451e60fc81d6" />
 
 ***
-
+## Milestone02~~
 ## DHCP & DYNAMIC IP ADDRESS
 
 For milestone02, we are changing from static to dynamic. For this to work, first the dhcp machines should be configured. After that we will be going to the command line and typing the following:
