@@ -81,7 +81,7 @@ sudo apt-get update
 We used the following commands below to create a deployer account for Ansible
 
 ```
-sudo useradd deployer
+sudo useradd -m deployer (run with -m so that the deployer account can have a home directory.)
 sudo passwd deployer
 sudo usermod -aG sudo deployer
 cd /etc/sudoers.d
