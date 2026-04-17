@@ -17,6 +17,8 @@ Since we are using a Windows OS version 11, I navigated to "View Network Connect
 
 * Default Gateway: 172.16.1.2
 
+## Milestone01~~
+
 ## Account Creation
 
 We renamed our PC name by going to this following location "File Explorer > This PC > Properties > Rename this PC > wks01-joyce"
@@ -30,6 +32,8 @@ We then added "chauncey.local" to the domain and created PTR records for it in m
 <img width="304" height="370" alt="image" src="https://github.com/user-attachments/assets/60cd59da-c6d8-4b61-b3e1-0f28b56790bc" />
 
 ***
+
+## Milestone02~~
 
 ## DHCP & DYNAMIC IP ADDRESS
 
