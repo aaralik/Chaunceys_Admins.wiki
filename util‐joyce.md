@@ -111,3 +111,20 @@ This is what it looks like when playing the game. You will need to use the space
 Here is our account "joe" on the scoreboard:
 
 <img width="504" height="569" alt="image" src="https://github.com/user-attachments/assets/d1a8966d-ad2b-498e-93c3-23c6d9b8af54" />
+
+***
+
+## Linux Admins
+
+The first thing we want to do on the util machine is navigate to the root user. From here, we want to create the sudoers file ``linux-admins`` using the following command: 
+
+``sudo visudo -f /etc/sudoers.d/linux-admins``
+
+In the newly created file, enter the following lines:
+
+``"%linux-admins@chauncey.local" ALL=(ALL) ALL``
+``%linux-admins ALL=(ALL) ALL``
+
+The reason we make sure to input both of these lines is that one uses a short-name DNS version to resolve the name. 
+
+With all of this complete, we can now test our Linux admin account, which can be seen in this [video](url)
