@@ -22,9 +22,9 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 11 | Use Ansible to install an apt-package. |
+| 11 | Use Ansible to install an apt-package.(Skip to timestamp 1:45 |[Ansible apt-package](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 12 | Use Ansible to install a yum package. |[Ansible SNAP](https://drive.google.com/file/d/1yw-QO6aJ9p-Mh1XUjdeR1TYyeSoJCsNE/view?usp=sharing)
+| 12 | Use Ansible to install a yum package. |[Ansible snap-package](https://drive.google.com/file/d/1yw-QO6aJ9p-Mh1XUjdeR1TYyeSoJCsNE/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |[Linux Local User](https://drive.google.com/file/d/16lh9N69awrLZfTmcJqUogAMiLJwGwfKx/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
