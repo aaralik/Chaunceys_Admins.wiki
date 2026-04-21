@@ -152,8 +152,18 @@ None of our machines are rocky! So we in fact cannot install a YUM package Inste
 
 - [thebeacer.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
 
+That is the playbook simply run it as you would any other and you will have successfully installed a SNAP package onto Util 
+
 ## Ansible Local Linux & Windows Domain User
 
 This is a rather simple playbook it creates a local Linux user on util-joyce and creates a domain user on dc01 and dc02s active directory.
 
 - [adminassemble.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
+
+After that is run you will be able to find a local Linux user on util and a domain user on dc01 AD
+
+<img width="1210" height="201" alt="image" src="https://github.com/user-attachments/assets/1a1f3310-b3ff-42de-ab8a-d46d7a468d84" />
+
+<img width="415" height="435" alt="image" src="https://github.com/user-attachments/assets/64e8f14b-b0d3-4a5b-bd1e-d9542b6313fb" />
+
+
