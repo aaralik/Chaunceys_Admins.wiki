@@ -151,3 +151,9 @@ To run this playbook we can use the command `ansible-playbook -i inventory.txt m
 None of our machines are rocky! So we in fact cannot install a YUM package Instead we have to install a package via SNAP 
 
 - [thebeacer.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
+
+## Ansible Local Linux & Windows Domain User
+
+This is a rather simple playbook it creates a local Linux user on util-joyce and creates a domain user on dc01 and dc02s active directory.
+
+- [adminassemble.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
