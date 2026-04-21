@@ -10,7 +10,7 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to help meet other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | [Milestone02 Video](https://drive.google.com/file/d/1Jnumj2NEz3MyZ94_U5BzomNppScD9S1I/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 5 | MGMT1, DC1, DC2, DFS1, DFS2, and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain, and at least one of your Linux systems as well. |
+| 5 | MGMT1, DC1, DC2, DFS1, DFS2, and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain, and at least one of your Linux systems as well. | [AD Computers Test Video](https://drive.google.com/file/d/1Z8_fN1fJ5X6Sy3_jnXXM4f95-rwu0RA1/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 6 | Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
