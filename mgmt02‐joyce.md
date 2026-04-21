@@ -134,7 +134,7 @@ This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping 
 <img width="1281" height="490" alt="image" src="https://github.com/user-attachments/assets/c132bc48-b1a6-4f8d-b11b-6570d9652aca" />
  
 
-## Ansible Playbook Syntax 
+## Ansible Playbook Syntax (apt-package install)
 
 <img width="588" height="387" alt="{D3CBD078-2605-4510-BBFF-485210587951}" src="https://github.com/user-attachments/assets/0d7e58ba-d64b-451e-894b-3df3908aceaa" />
 
@@ -143,3 +143,11 @@ This is the syntax for our playbook which is held in moonbuggy.yml
 To run this playbook we can use the command `ansible-playbook -i inventory.txt moonbuggy.yml -k -K`
 
 **Through this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/util‐joyce#moonbuggy), you can see moonbuggy actively running on the util box.**
+
+---
+
+## Ansible SNAP package install 
+
+None of our machines are rocky! So we in fact cannot install a YUM package Instead we have to install a package via SNAP 
+
+- [thebeacer.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
