@@ -132,3 +132,34 @@ Now it should appear in Services as "OpenSSH SSH Server":
 Later, when the dhcp01-joyce, dhcp02-joyce, and util-joyce was setup, we added PTR records for them in DNS Manager and a screenshot of this can be found below:
 
 <img width="911" height="347" alt="image" src="https://github.com/user-attachments/assets/413fcad5-48ad-49c6-a963-2458f6cef04c" />
+
+***
+
+## Linux Admins: 
+
+On mgmt01, we want to create a security group called linux-admins. This group should be able to sudo to root on one of your Linux systems. 
+
+To create a security group, navigate to the homepage of your server manager and, under tools, select Active Directory Users and Computers.
+
+<img width="1283" height="764" alt="image" src="https://github.com/user-attachments/assets/1c37f5ca-c080-416c-b2db-034a9e9a146b" />
+
+<img width="756" height="529" alt="image" src="https://github.com/user-attachments/assets/2d62ff52-a249-40d8-9b16-cb4ffddc9184" />
+
+From the page seen above, navigate to the Users directory on the left-hand side, and right-click it to create a new group: 
+
+<img width="758" height="537" alt="image" src="https://github.com/user-attachments/assets/5ae8d5cb-f323-465c-8c9c-79efbacf2e40" />
+
+Input all the information pertaining to the security group you're creating, as the one we created was for linux-admins, as seen in the screenshot below: 
+
+<img width="1283" height="764" alt="image" src="https://github.com/user-attachments/assets/0b49d51f-fbb7-4277-ba7a-878e8919e189" />
+
+Next, we need to add users to our Linux-admins group. The screenshots below show how to add one of our existing admin accounts to the linux-admins group. 
+
+<img width="798" height="910" alt="image" src="https://github.com/user-attachments/assets/031472d0-356c-422c-96a9-a96c55c42129" />
+
+Next, we want to create the Linux admin user for this step. The screenshot below shows the user I created. 
+
+<img width="830" height="1088" alt="image" src="https://github.com/user-attachments/assets/41a0ddd2-58c0-4cc8-95b3-c2a5cec33bf3" />
+
+We are now officially done with all the steps on the Windows machine. The following configuration will be carried over to the [util](url) machine. 
+
