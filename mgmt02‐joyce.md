@@ -167,3 +167,8 @@ After that is run you will be able to find a local Linux user on util and a doma
 <img width="415" height="435" alt="image" src="https://github.com/user-attachments/assets/64e8f14b-b0d3-4a5b-bd1e-d9542b6313fb" />
 
 
+--- 
+
+And here is my current inventory file that We have for ansible on mgmgt02
+[inventory.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/inventory.txt)
+
