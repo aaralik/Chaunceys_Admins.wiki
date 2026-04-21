@@ -161,5 +161,5 @@ Next, we want to create the Linux admin user for this step. The screenshot below
 
 <img width="830" height="1088" alt="image" src="https://github.com/user-attachments/assets/41a0ddd2-58c0-4cc8-95b3-c2a5cec33bf3" />
 
-We are now officially done with all the steps on the Windows machine. The following configuration will be carried over to the [util](url) machine. 
+### We are now officially done with all the steps on the Windows machine. The following configuration will be carried over to the [util](https://github.com/aaralik/Chaunceys_Admins/wiki/util‐joyce#linux-admins) machine. 
 
