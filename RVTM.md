@@ -24,7 +24,7 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 11 | Use Ansible to install an apt-package. |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 12 | Use Ansible to install a yum package. |
+| 12 | Use Ansible to install a yum package. |[Ansible SNAP](https://drive.google.com/file/d/1yw-QO6aJ9p-Mh1XUjdeR1TYyeSoJCsNE/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |[Linux Local User](https://drive.google.com/file/d/16lh9N69awrLZfTmcJqUogAMiLJwGwfKx/view?usp=sharing)
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
