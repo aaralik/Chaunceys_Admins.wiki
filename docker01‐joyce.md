@@ -91,3 +91,63 @@ sudo nano sys265
 Inside the sys265 file here is the information you can find:
 
 <img width="514" height="61" alt="image" src="https://github.com/user-attachments/assets/e3aea58f-3919-4fe8-ab35-b20177530e90" />
+
+## Installing Docker
+
+Here are the commands we used to install docker:
+
+```
+sudo apt update
+
+sudo apt install ca-certificates curl gnupg
+
+sudo install -m 0755 -d /etc/apt/keyrings
+
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+
+sudo chmod a+r /etc/apt/keyrings/docker.gpg
+
+echo \
+
+"deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
+
+$(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \ 
+
+sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+apt-cache policy docker-ce
+
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
+sudo systemctl status docker (it should be running 🏃)
+
+docker run hello-world (this is to double check that your installation is working correctly and that you can access and download images from Docker Hub)
+```
+
+We will begin the docker-compose installation:
+
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+sudo chmod +x /usr/local/bin/docker-compose
+
+docker-compose --version (this should show you a version if everything went accordingly!)
+
+docker run --rm archlinux:latest /bin/echo "HELLO"
+
+docker images (to check and see if the command we just ran worked)
+
+sudo ufw enable (enabling firewall)
+```
+
+## Running the docker compose file
+
+First of all we created the the compose.yaml file as shown below:
+
+<img width="681" height="289" alt="image" src="https://github.com/user-attachments/assets/b591c526-e253-4eb8-a3cf-c5086efdb84f" />
+
+Following this, we ran `docker compose up -d` and `docker compose ps`
+
+Then, we navigated to our mgmt01 machine and can see that our gitea is running !!
+
+<img width="1424" height="730" alt="image" src="https://github.com/user-attachments/assets/8236884a-42bf-40f5-af42-811b5a596321" />
