@@ -205,7 +205,7 @@ User Configuration
      → Desktop
        → Desktop
 
-Desktop Wallpaper → Enabled   |  \\MGMT01-JOYCE\Wallpaper\Chauncey.jpg   |  Style: Fill
+Desktop Wallpaper → Enabled   |  `\\MGMT01-JOYCE\Wallpaper\Chauncey.jpg`   |  Style: Fill
 
 
 Then to apply it on CMD for each respective workstation   `gpupdate /force`
