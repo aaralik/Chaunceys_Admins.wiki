@@ -163,3 +163,52 @@ Next, we want to create the Linux admin user for this step. The screenshot below
 
 ### We are now officially done with all the steps on the Windows machine. The following configuration will be carried over to the [util](https://github.com/aaralik/Chaunceys_Admins/wiki/util‐joyce#linux-admins) machine. 
 
+---
+
+## Corporate Wallpaper
+
+First find an image you would like to make your wallpaper then put it into a folder on the network drive. 
+
+Make sure that the folder is shared on the network and users can access it.
+
+Right-click the Wallpapers folder → Properties -> Go to Sharing tab -> Click Advanced Sharing -> Check Share this folder -> Click Permissions
+
+Add: `Authenticated Users` -> Give Read permission -> Click OK → Apply
+
+Once that's done and you know you can access it on W1 & W2 we can then make a GPO
+
+- Open Group Policy Management 
+
+Create a new OU called Wallpaper, Then on Active Directory Move W1, W2 and MGMT1 into the new OU called Wallpaper 
+
+Then in GPO right click Wallpaper OU and "Create a GPO in this domain, and Link it here" I named mine The Company's Willis.
+
+After this we have to edit a current GPO to enable loopback
+
+Go to Computer Configuration
+ → Policies
+   → Administrative Templates
+     → System
+       → Group Policy
+
+Then find and set User Group Policy loopback processing mode → Enabled
+- Mode: Merge
+
+<img width="938" height="664" alt="Screenshot 2026-04-22 194636" src="https://github.com/user-attachments/assets/113cd004-5ca9-42d5-9a7b-3edcb01442b0" />
+
+
+Now to set the wallpaper go to User Configuration 
+
+User Configuration
+ → Policies
+   → Administrative Templates
+     → Desktop
+       → Desktop
+
+Desktop Wallpaper → Enabled   |  \\MGMT01-JOYCE\Wallpaper\Chauncey.jpg   |  Style: Fill
+
+
+Then to apply it on CMD for each respective workstation   `gpupdate /force`
+
+
+
