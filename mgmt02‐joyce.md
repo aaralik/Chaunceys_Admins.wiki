@@ -127,6 +127,8 @@ This is the syntax of the inventory.txt file.
 
 <img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
 
+***
+
 ## Ansible pings
 
 This will ping all Linux Boxes `ansible linux -i inventory.txt -m ping`
@@ -136,6 +138,8 @@ This will ping all Linux Boxes `ansible linux -i inventory.txt -m ping`
 This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping -u deployer@chauncey.local --ask-pass`
 
 <img width="1281" height="490" alt="image" src="https://github.com/user-attachments/assets/c132bc48-b1a6-4f8d-b11b-6570d9652aca" />
+
+***
 
 ## Milestone03~~
 
@@ -161,6 +165,8 @@ That is the playbook simply run it as you would any other and you will have succ
 
 <img width="982" height="449" alt="image" src="https://github.com/user-attachments/assets/01483027-445f-4b31-bd3d-122decb06949" />
 
+***
+
 ## Ansible Local Linux & Windows Domain User
 
 This is a rather simple playbook it creates a local Linux user on util-joyce and creates a domain user on dc01 and dc02s active directory.
@@ -176,6 +182,6 @@ After that is run you will be able to find a local Linux user on util and a doma
 
 --- 
 
-And here is my current inventory file that We have for ansible on mgmgt02
-[inventory.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/inventory.txt)
+And here is my current inventory file that we have for ansible on mgmt02:
 
+[inventory.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/inventory.txt)
