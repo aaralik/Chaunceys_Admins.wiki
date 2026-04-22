@@ -25,6 +25,8 @@ Don't forget to `sudo netplan apply` and now when you type `ip a` you should be 
 
 ***
 
+## Milestone01~~
+
 ## Account Creation
 
 `passwd`
@@ -70,6 +72,8 @@ Now mgmt02 is domain joined and here is what it looks like:
 <img width="442" height="360" alt="image" src="https://github.com/user-attachments/assets/eb828726-9fef-4554-b924-43cdff2977b0" />
 
 ***
+
+## Milestone02~~
 
 ## Ansible on mgmt02-joyce
 
@@ -132,7 +136,8 @@ This will ping all Linux Boxes `ansible linux -i inventory.txt -m ping`
 This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping -u deployer@chauncey.local --ask-pass`
 
 <img width="1281" height="490" alt="image" src="https://github.com/user-attachments/assets/c132bc48-b1a6-4f8d-b11b-6570d9652aca" />
- 
+
+## Milestone03~~
 
 ## Ansible Playbook Syntax (apt-package install)
 
@@ -148,11 +153,13 @@ To run this playbook we can use the command `ansible-playbook -i inventory.txt m
 
 ## Ansible SNAP package install 
 
-None of our machines are rocky! So we in fact cannot install a YUM package Instead we have to install a package via SNAP 
+None of our machines are rocky! So we in fact cannot install a YUM package Instead we have to install a package via SNAP.
 
 - [thebeacer.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
 
 That is the playbook simply run it as you would any other and you will have successfully installed a SNAP package onto Util 
+
+<img width="982" height="449" alt="image" src="https://github.com/user-attachments/assets/01483027-445f-4b31-bd3d-122decb06949" />
 
 ## Ansible Local Linux & Windows Domain User
 
