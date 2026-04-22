@@ -49,3 +49,5 @@ Provide a quick video proving:
 * [dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhc0202%E2%80%90joyce)
 * [util-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce)
 * [docker01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/docker01%E2%80%90joyce)
+* [dfs01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs01%E2%80%90joyce)
+* [dfs02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs02%E2%80%90joyce)
