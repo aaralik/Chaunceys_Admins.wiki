@@ -177,11 +177,11 @@ Right-click the Wallpapers folder → Properties -> Go to Sharing tab -> Click A
 
 Add: `Authenticated Users` -> Give Read permission -> Click OK → Apply
 
-Once that's done and you know you can access it on W1 & W2 we can then make a GPO
+Once that's done and you know you can access it on WKS01 & WKS02 we can then make a GPO
 
 - Open Group Policy Management 
 
-Create a new OU called Wallpaper, Then on Active Directory Move W1, W2 and MGMT1 into the new OU called Wallpaper 
+Create a new OU called Wallpaper, Then on Active Directory Move WKS01, WKS02 and MGMT01 into the new OU called Wallpaper 
 
 Then in GPO right click Wallpaper OU and "Create a GPO in this domain, and Link it here" I named mine The Company's Willis.
 
