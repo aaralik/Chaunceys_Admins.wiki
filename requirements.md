@@ -1,4 +1,4 @@
-RVTM Board Tests List:
+# RVTM Board Tests List
 
 ## Test 1.1
 
