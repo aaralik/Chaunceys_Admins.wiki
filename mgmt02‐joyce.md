@@ -143,8 +143,6 @@ This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping 
 
 ***
 
-## Milestone03~~
-
 ## Ansible Playbook
 
 <img width="588" height="387" alt="{D3CBD078-2605-4510-BBFF-485210587951}" src="https://github.com/user-attachments/assets/0d7e58ba-d64b-451e-894b-3df3908aceaa" />
@@ -156,6 +154,8 @@ To run this playbook we can use the command `ansible-playbook -i inventory.txt m
 **Through this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/util‐joyce#moonbuggy), you can see moonbuggy actively running on the util box.**
 
 ---
+
+## Milestone03~~
 
 ## Ansible APT Package Install
 
