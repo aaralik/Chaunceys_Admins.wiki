@@ -42,3 +42,7 @@ ipconfig /release
 ipconfig /renew
 ipconfig /all
 ```
+
+## Milestone03~~
+
+From the command line type `gpupdate /force` and it should show the new corporate wallpaper!
