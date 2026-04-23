@@ -21,6 +21,27 @@ Log in
 And you should still be able to login with a domain account even when one of the DC machines are turned off!
 
 
+## Test 3.1
+
+**Task:** MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems.
+
+**Steps:**
+
+This is the syntax of the inventory.txt file. 
+
+<img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
+
+And then we pinged all of our machines from mgmt02 through Ansible:
+
+This will ping all Linux Boxes `ansible linux -i inventory.txt -m ping`
+
+<img width="827" height="643" alt="image" src="https://github.com/user-attachments/assets/b1808da6-aca8-4d8a-9deb-e09d6f7d9665" />
+
+This will ping all Windows Boxes `ansbible windows -i inventory.txt -m win_ping -u deployer@chauncey.local --ask-pass`
+
+<img width="1281" height="490" alt="image" src="https://github.com/user-attachments/assets/c132bc48-b1a6-4f8d-b11b-6570d9652aca" />
+
+
 ***
 
 ## Test 4.1
