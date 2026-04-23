@@ -181,6 +181,8 @@ That is the playbook simply run it as you would any other and you will have succ
 
 <img width="982" height="449" alt="image" src="https://github.com/user-attachments/assets/01483027-445f-4b31-bd3d-122decb06949" />
 
+Here is the `tree` command working on [util-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce#ansible-snap-package)
+
 ***
 
 ## Ansible Local Linux & Windows Domain User
