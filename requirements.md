@@ -232,6 +232,42 @@ Then, we navigated to one of our Windows machines and can see that our gitea is 
 
 **Steps:** 
 
+First find an image you would like to make your wallpaper then put it into a folder on the network drive.
+
+Make sure that the folder is shared on the network and users can access it.
+
+Right-click the Wallpapers folder → Properties -> Go to Sharing tab -> Click Advanced Sharing -> Check Share this folder -> Click Permissions
+
+Add: Authenticated Users -> Give Read permission -> Click OK → Apply
+
+Once that's done and you know you can access it on WKS01 & WKS02 we can then make a GPO
+
+Open Group Policy Management
+Create a new OU called Wallpaper, Then on Active Directory Move WKS01, WKS02 and MGMT01 into the new OU called Wallpaper
+
+Then in GPO right click Wallpaper OU and "Create a GPO in this domain, and Link it here" I named mine The Company's Willis.
+
+After this we have to edit a current GPO to enable loopback
+
+Go to Computer Configuration → Policies → Administrative Templates → System → Group Policy
+
+Then find and set User Group Policy loopback processing mode → Enabled
+
+Mode: Merge
+
+Create a GPO related to Wallpapers:
+
+<img width="872" height="662" alt="image" src="https://github.com/user-attachments/assets/7459a55e-cd98-4771-9143-3f3a1e901a2a" />
+
+Now to set the wallpaper go to User Configuration
+
+User Configuration → Policies → Administrative Templates → Desktop → Desktop
+
+Desktop Wallpaper → Enabled | \\MGMT01-JOYCE\Wallpaper\Chauncey.jpg | Style: Fill
+
+Then to apply it on CMD for each respective workstation gpupdate /force
+
+
 ***
 
 ## Test 10.1
