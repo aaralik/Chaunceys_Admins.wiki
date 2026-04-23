@@ -130,6 +130,26 @@ Linux Systems
 
 **Steps:** 
 
+Create the linux-admins group in AD as shown below:
+
+<img width="609" height="246" alt="image" src="https://github.com/user-attachments/assets/af19bc51-396b-48b5-8cb9-879bd224a7f3" />
+
+We then made the following changes in util-joyce:
+
+The first thing we want to do on the util machine is navigate to the root user. From here, we want to create the sudoers file linux-admins using the following command:
+
+`sudo visudo -f /etc/sudoers.d/linux-admins`
+
+In the newly created file, enter the following lines:
+
+`"%linux-admins@chauncey.local" ALL=(ALL) ALL %linux-admins ALL=(ALL) ALL`
+
+The reason we make sure to input both of these lines is that one uses a short-name DNS version to resolve the name.
+
+And on util-joyce, you can see that it can gain root access. 
+
+<img width="411" height="145" alt="image" src="https://github.com/user-attachments/assets/d2ddbb39-15c4-4006-b3d0-1f0cd7fa9074" />
+
 ***
 
 ## Test 7.1
@@ -137,6 +157,66 @@ Linux Systems
 **Task:** Install Docker and a wiki/application of your choice on Docker. (NOT WORDPRESS!)
 
 **Steps:** 
+
+## Installing Docker
+
+Here are the commands we used to install docker:
+
+```
+sudo apt update
+
+sudo apt install ca-certificates curl gnupg
+
+sudo install -m 0755 -d /etc/apt/keyrings
+
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+
+sudo chmod a+r /etc/apt/keyrings/docker.gpg
+
+echo \
+
+"deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
+
+$(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \ 
+
+sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+apt-cache policy docker-ce
+
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
+sudo systemctl status docker (it should be running 🏃)
+
+docker run hello-world (this is to double check that your installation is working correctly and that you can access and download images from Docker Hub)
+```
+
+We will begin the docker-compose installation:
+
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+sudo chmod +x /usr/local/bin/docker-compose
+
+docker-compose --version (this should show you a version if everything went accordingly!)
+
+docker run --rm archlinux:latest /bin/echo "HELLO"
+
+docker images (to check and see if the command we just ran worked)
+
+sudo ufw enable (enabling firewall)
+```
+
+## Running the docker compose file
+
+First of all we created the the compose.yaml file as shown below:
+
+<img width="681" height="289" alt="image" src="https://github.com/user-attachments/assets/b591c526-e253-4eb8-a3cf-c5086efdb84f" />
+
+Following this, we ran `docker compose up -d` and `docker compose ps`
+
+Then, we navigated to one of our Windows machines and can see that our gitea is running !!
+
+<img width="1424" height="730" alt="image" src="https://github.com/user-attachments/assets/8236884a-42bf-40f5-af42-811b5a596321" />
 
 ***
 
