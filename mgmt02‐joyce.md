@@ -159,7 +159,7 @@ To run this playbook we can use the command `ansible-playbook -i inventory.txt m
 
 None of our machines are rocky! So we in fact cannot install a YUM package Instead we have to install a package via SNAP.
 
-- [thebeacer.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
+- [thebeaver.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
 
 That is the playbook simply run it as you would any other and you will have successfully installed a SNAP package onto Util 
 
