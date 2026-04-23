@@ -159,6 +159,15 @@ To run this playbook we can use the command `ansible-playbook -i inventory.txt m
 
 ## Ansible APT Package Install
 
+Using the [cowsay.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/cowsay.yml) file we were able to get Ansible to install an APT package. Here is what our cowsay.yml file looks like
+
+<img width="415" height="281" alt="image" src="https://github.com/user-attachments/assets/a2a7f962-6765-489d-9828-c46376572f71" />
+
+Here is our Ansible running on mgmt02:
+
+<img width="796" height="226" alt="image" src="https://github.com/user-attachments/assets/acf2df28-3bd9-4cbe-a94b-30b8cee15fff" />
+
+And you can view the cowsay apt package working on util from this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce#cowsay)
 
 ***
 
@@ -185,9 +194,6 @@ After that is run you will be able to find a local Linux user on util and a doma
 <img width="1210" height="201" alt="image" src="https://github.com/user-attachments/assets/1a1f3310-b3ff-42de-ab8a-d46d7a468d84" />
 
 <img width="415" height="435" alt="image" src="https://github.com/user-attachments/assets/64e8f14b-b0d3-4a5b-bd1e-d9542b6313fb" />
-
-
---- 
 
 And here is our current inventory file that we have for ansible on mgmt02:
 
