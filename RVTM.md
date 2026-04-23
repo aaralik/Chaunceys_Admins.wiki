@@ -18,7 +18,7 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [8.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-81)<br>[8.1 Video](no link yet) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [9.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-91)<br>[9.1 Video](https://drive.google.com/file/d/1n77LArg6vP99xdu9z8kXryfw3x3W5Dzx/view?usp=sharing) |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [9.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-91)<br>[9.1 Video](https://drive.google.com/file/d/1n77LArg6vP99xdu9z8kXryfw3x3W5Dzx/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [10.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-101)<br>[10.1 Video](no link yet) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
