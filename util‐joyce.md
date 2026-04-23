@@ -98,7 +98,7 @@ Inside the sys265 file, here is the information you can find:
 
 ## Moonbuggy 
 
-In the screenshots below, you can see the Moonbuggy application we installed with [Ansible](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce#ansible-playbook-syntax) actively running on the util system. 
+In the screenshots below, you can see the Moonbuggy application we installed with [Ansible](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce#ansible-playbook) actively running on the util system. 
 
 To run the game application, all you will need to type is `moon-buggy`
 
