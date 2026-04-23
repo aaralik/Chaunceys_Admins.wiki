@@ -20,6 +20,45 @@ Log in
 
 And you should still be able to login with a domain account even when one of the DC machines are turned off!
 
+***
+
+## Test 2.1
+
+**Task:** DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or DHCP2, and run ipconfig /release and /renew from W1.
+
+**Steps:** 
+
+DHCP01 & DHCP02:
+
+Run the following commands in order to setup dhcp:
+```
+sudo apt-get install isc-dhcp-server
+sudo mv /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.og
+sudo nano /etc/dhcp/dhcpd.conf
+```
+Here is the link to our [dhpcd.conf](https://github.com/aaralik/Chaunceys_Admins/blob/main/dhcpd.conf) file.
+
+Following this, do `sudo nano /etc/default/isc-dhcp-server`:
+
+<img width="147" height="47" alt="image" src="https://github.com/user-attachments/assets/2dfe6305-9724-441d-860a-4a4659832181" />
+
+And then:
+```
+sudo systemctl enable isc-dhcp-server
+sudo systemctl start isc-dhcp-server
+sudo systemctl status isc-dhcp-server
+```
+
+For milestone02, we are changing from static to dynamic. Make sure workstation's are set to receive DHCP IP addresses. For this to work, first the dhcp machines should be configured. And then turn off one of the dhcp machines and type the following in the command line:
+
+```
+ipconfig /release
+ipconfig /renew
+```
+
+And you should still be able to have a dhcp IP address even when one of the dhcp machines are turned off!
+
+***
 
 ## Test 3.1
 
