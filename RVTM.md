@@ -26,6 +26,6 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 12 | Use Ansible to install a yum package. |[12.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-121)<br>[12.1 Video](https://drive.google.com/file/d/1mt5cUcUqB436jMgohRgJNyFEs2jAMt1M/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |[13.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-131)<br>[13.1 Video](https://drive.google.com/file/d/16lh9N69awrLZfTmcJqUogAMiLJwGwfKx/view?usp=sharing) |
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |[13.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-131)<br>[13.1 Video](https://drive.google.com/file/d/16lh9N69awrLZfTmcJqUogAMiLJwGwfKx/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 14 | Use Ansible to add a new Windows domain user. |[14.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-141)<br>[14.1 Video](https://drive.google.com/file/d/16lh9N69awrLZfTmcJqUogAMiLJwGwfKx/view?usp=sharing) |
+| 14 | Use Ansible to add a new Windows domain user. |[14.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-141)<br>[14.1 Video](https://drive.google.com/file/d/16lh9N69awrLZfTmcJqUogAMiLJwGwfKx/view?usp=sharing) |
