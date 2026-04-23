@@ -158,8 +158,6 @@ And on util-joyce, you can see that it can gain root access.
 
 **Steps:** 
 
-## Installing Docker
-
 Here are the commands we used to install docker:
 
 ```
@@ -206,7 +204,7 @@ docker images (to check and see if the command we just ran worked)
 sudo ufw enable (enabling firewall)
 ```
 
-## Running the docker compose file
+To run the docker compose file:
 
 First of all we created the the compose.yaml file as shown below:
 
