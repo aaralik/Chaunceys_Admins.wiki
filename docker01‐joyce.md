@@ -148,6 +148,6 @@ First of all we created the the compose.yaml file as shown below:
 
 Following this, we ran `docker compose up -d` and `docker compose ps`
 
-Then, we navigated to our mgmt01 machine and can see that our gitea is running !!
+Then, we navigated to one of our Windows machines and can see that our gitea is running !!
 
 <img width="1424" height="730" alt="image" src="https://github.com/user-attachments/assets/8236884a-42bf-40f5-af42-811b5a596321" />
