@@ -302,6 +302,19 @@ So the apt package was a success!!
 
 **Steps:** 
 
+None of our machines are rocky! So we in fact cannot install a YUM package Instead we have to install a package via SNAP.
+
+[thebeaver.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/thebeaver.yml)
+
+That is the playbook simply run it as you would any other and you will have successfully installed a SNAP package onto Util:
+
+<img width="982" height="449" alt="image" src="https://github.com/user-attachments/assets/7b10d8b4-dc6b-4f57-8e53-97b5bbe5712c" />
+
+Here is the tree command in action on the util-joyce machine:
+
+<img width="531" height="196" alt="image" src="https://github.com/user-attachments/assets/caa663b3-1c2e-48a1-a95b-49b0f13be5e2" />
+
+
 ***
 
 ## Test 13.1
