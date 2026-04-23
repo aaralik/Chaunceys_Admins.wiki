@@ -44,5 +44,5 @@ Provide a quick video proving:
 * [wks01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01%E2%80%90joyce)
 * [wks02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02%E2%80%90joyce)
 * [dhcp01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp01%E2%80%90joyce)
-* [dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhc02%E2%80%90joyce)
+* [dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp02%E2%80%90joyce)
 * [util-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce)
