@@ -105,6 +105,65 @@ To run the game application, all you will need to type is `moon-buggy`. This is 
 
 ***
 
+## Test 5.1
+
+**Task:** MGMT1, DC1, DC2, DFS1, DFS2, and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain, and at least one of your Linux systems as well.
+
+**Steps:** 
+
+Windows Systems
+* Log on to WKS01, WKS02, MGMT01
+  * Control Panel > System and Security > System
+  * Find the domain section: "chauncey.local"
+* Log on to DC01, DC02, DFS01, DFS02
+  * Find the domain section: "chauncey.local"
+
+Linux Systems
+* Log on to DOCKER01, DHCP01, DHCP02, UTIL, MGMT02
+  * Type `realm list` and it should pop up as "chauncey.local"
+
+***
+
+## Test 6.1
+
+**Task:** Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
+
+**Steps:** 
+
+***
+
+## Test 7.1
+
+**Task:** Install Docker and a wiki/application of your choice on Docker. (NOT WORDPRESS!)
+
+**Steps:** 
+
+***
+
+## Test 8.1
+
+**Task:** Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
+
+**Steps:** 
+
+***
+
+## Test 9.1
+
+**Task:** Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.
+
+**Steps:** 
+
+***
+
+## Test 10.1
+
+**Task:** Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
+
+**Steps:** 
+
+***
+
 ## Test 11.1
 
 **Task:** Use Ansible to install an apt-package.
@@ -122,3 +181,26 @@ Following this, we saw it in action in util-joyce:
 So the apt package was a success!!
 
 ***
+
+## Test 12.1
+
+**Task:** Use Ansible to install a yum package.
+
+**Steps:** 
+
+***
+
+## Test 13.1
+
+**Task:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
+
+**Steps:** 
+
+***
+
+## Test 14.1
+
+**Task:** Use Ansible to add a new Windows domain user.
+
+**Steps:** 
+
