@@ -43,6 +43,6 @@ Provide a quick video proving:
 * [dc02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dc02%E2%80%90joyce#milestone02)
 * [wks01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01%E2%80%90joyce)
 * [wks02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02%E2%80%90joyce)
-* [dhcp01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp101%E2%80%90joyce)
-* [dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhc0202%E2%80%90joyce)
+* [dhcp01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp01%E2%80%90joyce)
+* [dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhc02%E2%80%90joyce)
 * [util-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce)
