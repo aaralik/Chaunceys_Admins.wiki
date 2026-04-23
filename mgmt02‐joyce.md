@@ -111,6 +111,8 @@ Inside the sys265 file here is the information you can find:
 
 <img width="611" height="122" alt="image" src="https://github.com/user-attachments/assets/56639bc4-aa85-43ed-8ee8-3a06c51e3684" />
 
+***
+
 ## Creating an RSA Keypair
 
 `ssh-keygen -t rsa -C "sys265"`
@@ -187,6 +189,6 @@ After that is run you will be able to find a local Linux user on util and a doma
 
 --- 
 
-And here is my current inventory file that we have for ansible on mgmt02:
+And here is our current inventory file that we have for ansible on mgmt02:
 
 [inventory.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/inventory.txt)
