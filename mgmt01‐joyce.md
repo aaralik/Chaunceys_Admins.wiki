@@ -135,6 +135,8 @@ Later, when the dhcp01-joyce, dhcp02-joyce, and util-joyce was setup, we added P
 
 ***
 
+## Milestone03~~
+
 ## Linux Admins: 
 
 On mgmt01, we want to create a security group called linux-admins. This group should be able to sudo to root on one of your Linux systems. 
