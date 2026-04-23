@@ -323,6 +323,17 @@ Here is the tree command in action on the util-joyce machine:
 
 **Steps:** 
 
+On mgmt02, run the Ansible playbook that creates the Linux local user.
+
+<img width="1264" height="461" alt="image" src="https://github.com/user-attachments/assets/f1071351-7f8b-4e8e-8859-8777cb8eaba0" />
+
+Here is a link to our [playbook](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/adminassemble.yml)
+
+It shall pop up under users:
+
+<img width="1202" height="221" alt="image" src="https://github.com/user-attachments/assets/3560a5e5-6946-493e-8566-42091df4045e" />
+
+
 ***
 
 ## Test 14.1
@@ -331,3 +342,15 @@ Here is the tree command in action on the util-joyce machine:
 
 **Steps:** 
 
+On mgmt02, run the Ansible playbook that creates the Windows local user.
+
+<img width="1264" height="461" alt="image" src="https://github.com/user-attachments/assets/f1071351-7f8b-4e8e-8859-8777cb8eaba0" />
+
+Here is a link to our [playbook](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/adminassemble.yml)
+
+It shall pop up under users:
+
+<img width="521" height="505" alt="image" src="https://github.com/user-attachments/assets/00e883d8-b39e-4c46-978e-b49b12ed7d8f" />
+
+Here is another picture showing this:
+<img width="412" height="546" alt="image" src="https://github.com/user-attachments/assets/5e6bb092-8f24-4bf1-90d0-ba9a07d39915" />
