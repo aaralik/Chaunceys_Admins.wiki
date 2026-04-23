@@ -23,11 +23,33 @@ And you should still be able to login with a domain account even when one of the
 
 ***
 
+## Test 4.1
 
+**Task:** Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to help meet other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
+
+**Steps:**
+
+This is the syntax of the inventory.txt file. 
+
+<img width="545" height="650" alt="image" src="https://github.com/user-attachments/assets/6fd8fc4f-8e9e-4500-b355-5dba59633814" />
+
+This is the syntax for our playbook which is held in [moonbuggy.yml](https://github.com/aaralik/Chaunceys_Admins/blob/main/ansible/moonbuggy.yml)
+
+<img width="588" height="387" alt="{D3CBD078-2605-4510-BBFF-485210587951}" src="https://github.com/user-attachments/assets/0d7e58ba-d64b-451e-894b-3df3908aceaa" />
+
+To run this playbook we can use the command `ansible-playbook -i inventory.txt moonbuggy.yml -k -K`
+
+To run the game application, all you will need to type is `moon-buggy`. This is what it looks like when moonbuggy application is in action:
+
+<img width="1243" height="1076" alt="image" src="https://github.com/user-attachments/assets/13ccee95-0b32-474b-b88c-1c635bbf0cd1" />
+
+***
 
 ## Test 11.1
 
 **Task:** Use Ansible to install an apt-package.
+
+**Steps**
 
 First, we created a yaml file link [here](https://github.com/aaralik/Chaunceys_Admins/blob/main/cowsay.yml) and ran that on mgmt02 through Ansible:
 
