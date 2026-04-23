@@ -146,3 +146,5 @@ You can view the Ansible APT package installing process from this [link](https:/
 Using snap in Ansible, we downloaded the tree package and here it is shown running on util:
 
 <img width="531" height="196" alt="image" src="https://github.com/user-attachments/assets/7797119b-81ba-405b-8347-050beec7dc19" />
+
+You can also view the Ansible SNAP package installing process using this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce#ansible-snap-package-install)
