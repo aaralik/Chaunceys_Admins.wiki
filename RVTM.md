@@ -12,9 +12,9 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2, and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain, and at least one of your Linux systems as well. | [5.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-51)<br>[5.1 Video](https://drive.google.com/file/d/1YGdMaycQ7NdQS99ZOyt1iSCxO6BKrnwt/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 6 | Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [6.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-61)<br>[6.1 Video](https://drive.google.com/file/d/1nusruuf15hfXyTgxFinmt5DJMXy0oEwj/view?usp=sharing) |
+| 6 | Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [6.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-61)<br>[6.1 Video](https://drive.google.com/file/d/1nusruuf15hfXyTgxFinmt5DJMXy0oEwj/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 7 | Install Docker and a wiki/application of your choice on Docker. (NOT WORDPRESS!) | [7.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-71)<br>[7.1 Video](https://drive.google.com/file/d/1tPX4j5dtW7-dVYuOdRVa07bH25z6jJAF/view?usp=sharing) |
+| 7 | Install Docker and a wiki/application of your choice on Docker. (NOT WORDPRESS!) | [7.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-71)<br>[7.1 Video](https://drive.google.com/file/d/1tPX4j5dtW7-dVYuOdRVa07bH25z6jJAF/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [8.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-81)<br>[8.1 Video](no link yet) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
