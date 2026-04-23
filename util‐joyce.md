@@ -138,3 +138,5 @@ With all of this complete, we can now test our Linux admin account, which can be
 We were able to get cowsay through an apt package from Ansible on mgmt02. Here is what our cowsay running looks like:
 
 <img width="291" height="135" alt="image" src="https://github.com/user-attachments/assets/41047a8d-b197-4592-ae95-fcdc33c4c696" />
+
+You can view the Ansible APT package installing process from this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce#ansible-apt-package-install)
