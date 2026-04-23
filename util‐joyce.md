@@ -140,3 +140,9 @@ We were able to get cowsay through an apt package from Ansible on mgmt02. Here i
 <img width="291" height="135" alt="image" src="https://github.com/user-attachments/assets/41047a8d-b197-4592-ae95-fcdc33c4c696" />
 
 You can view the Ansible APT package installing process from this [link](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt02%E2%80%90joyce#ansible-apt-package-install)
+
+## Ansible Snap Package
+
+Using snap in Ansible, we downloaded the tree package and here it is shown running on util:
+
+<img width="531" height="196" alt="image" src="https://github.com/user-attachments/assets/7797119b-81ba-405b-8347-050beec7dc19" />
