@@ -114,6 +114,8 @@ Here is our account "joe" on the scoreboard:
 
 ***
 
+## Milestone03~~
+
 ## Linux Admins
 
 The first thing we want to do on the util machine is navigate to the root user. From here, we want to create the sudoers file ``linux-admins`` using the following command: 
@@ -127,4 +129,12 @@ In the newly created file, enter the following lines:
 
 The reason we make sure to input both of these lines is that one uses a short-name DNS version to resolve the name. 
 
-With all of this complete, we can now test our Linux admin account, which can be seen in this [video](url)
+With all of this complete, we can now test our Linux admin account, which can be seen in this [video](https://drive.google.com/file/d/1nusruuf15hfXyTgxFinmt5DJMXy0oEwj/view?usp=sharing)
+
+***
+
+## Cowsay
+
+We were able to get cowsay through an apt package from Ansible on mgmt02. Here is what our cowsay running looks like:
+
+<img width="291" height="135" alt="image" src="https://github.com/user-attachments/assets/41047a8d-b197-4592-ae95-fcdc33c4c696" />
