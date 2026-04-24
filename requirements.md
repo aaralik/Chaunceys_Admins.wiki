@@ -309,6 +309,10 @@ You should now be able to RDP into wks02 from wks01 and from wks01 to wks02!!!
 
 <img width="849" height="557" alt="image" src="https://github.com/user-attachments/assets/900ba237-a544-47f4-946d-84f37dc3c7f6" />
 
+Here is another screenshot of what it should look like:
+
+<img width="860" height="556" alt="image" src="https://github.com/user-attachments/assets/af52d17a-44be-4407-a7ab-51a09cfa5caa" />
+
 ***
 
 ## Test 9.1
