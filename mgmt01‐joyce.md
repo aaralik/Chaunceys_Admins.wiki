@@ -211,3 +211,44 @@ Desktop Wallpaper → Enabled   |  `\\MGMT01-JOYCE\Wallpaper\Chauncey.jpg`   |  
 
 
 Then to apply it on CMD for each respective workstation   `gpupdate /force`
+
+***
+
+## Create DFS namespace & Add targets
+
+To continue with our DFS creation, we are going to do the following commands on our mgmt01 machine:
+
+```
+New-DfsnRoot -TargetPath "\\dfs01-joyce\Profiles$" -Type DomainV2 -Path "\\chauncey.local\Profiles"
+New-DfsnRoot -TargetPath "\\dfs01-joyce\Homes$" -Type DomainV2 -Path "\\chauncey.local\Homes"
+
+New-DfsnRootTarget -Path "\\chauncey.local\Profiles" -TargetPath "\\dfs02-joyce\Profiles$"
+New-DfsnRootTarget -Path "\\chauncey.local\Homes" -TargetPath "\\dfs02-joyce\Homes$"
+```
+
+You can verify the commands above by running the commands below: 
+
+```
+Get-DfsnRootTarget -Path "\\chauncey.local\Profiles"
+Get-DfsnRootTarget -Path "\\chauncey.local\Homes"
+```
+
+Now we can set-up the actual DFS Replication using the commands below: 
+
+```
+New-DfsReplicationGroup -GroupName "ProfilesRG" -DomainName "chauncey.local"
+New-DfsReplicatedFolder -GroupName "ProfilesRG" -FolderName "Profiles" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "ProfilesRG" -ComputerName "dfs01-joyce" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "ProfilesRG" -ComputerName "dfs02-joyce" -DomainName "chauncey.local"
+Set-DfsrMembership -GroupName "ProfilesRG" -FolderName "Profiles" -ComputerName "dfs01-joyce" -ContentPath "C:\DFSRoots\Profiles" -PrimaryMember $true -DomainName "chauncey.local" -Force
+Set-DfsrMembership -GroupName "ProfilesRG" -FolderName "Profiles" -ComputerName "dfs02-joyce" -ContentPath "C:\DFSRoots\Profiles" -PrimaryMember $false -DomainName "chauncey.local" -Force
+Add-DfsrConnection -GroupName "ProfilesRG" -SourceComputerName "dfs01-joyce" -DestinationComputerName "dfs02-joyce" -DomainName "chauncey.local"
+New-DfsReplicationGroup -GroupName "HomesRG" -DomainName "chauncey.local"
+New-DfsReplicatedFolder -GroupName "HomesRG" -FolderName "Homes" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "HomesRG" -ComputerName "dfs01-joyce" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "HomesRG" -ComputerName "dfs02-joyce" -DomainName "chauncey.local"
+Set-DfsrMembership -GroupName "HomesRG" -FolderName "Homes" -ComputerName "dfs01-joyce" -ContentPath "C:\DFSRoots\Homes" -PrimaryMember $true -DomainName "chauncey.local" -Force
+Set-DfsrMembership -GroupName "HomesRG" -FolderName "Homes" -ComputerName "dfs02-joyce" -ContentPath "C:\DFSRoots\Homes" -PrimaryMember $false -DomainName "chauncey.local" -Force
+Add-DfsrConnection -GroupName "HomesRG" -SourceComputerName "dfs01-joyce" -DestinationComputerName "dfs02-joyce" -DomainName "chauncey.local"
+```
+
