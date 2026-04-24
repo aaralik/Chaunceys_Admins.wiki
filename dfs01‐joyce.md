@@ -69,4 +69,5 @@ Set-Acl "C:\DFSRoots\Homes" $acl
 
 ### **Be sure to run on DFS01 FIRST**
 
-The next steps will be performed on the mgmt01 machine, and you can find the documentation [here](url). 
+The next steps will be performed on the mgmt01 machine, and you can find the documentation [here](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01‐joyce#create-dfs-namespace--add-targets).
+
