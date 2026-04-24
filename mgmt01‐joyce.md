@@ -290,4 +290,4 @@ Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" `
   Select-Object Name, ProfilePath, HomeDirectory, HomeDrive
 ```
 
-The rest of the verification can be found on the documentation pages for [wks01](url) and [wks02](url). 
+The rest of the verification can be found on the documentation pages for [wks01](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01‐joyce#dfs-verification) and [wks02](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02‐joyce#dfs-verification). 
