@@ -80,3 +80,4 @@ Get-PSDrive H — confirms that PowerShell recognizes the H: drive as a mapped d
 
 echo "DFS test" > H:\test.txt — writes a test file through the mapped drive to confirm it's writable, not just visible
 
+Now perform the same thing on [wks02](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02‐joyce#dfs-verification)
