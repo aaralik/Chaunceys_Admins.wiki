@@ -28,7 +28,6 @@ Provide a quick video proving:
 * Ansible Users
 * Group Policy completed
 * Final Documentation Complete
-* Reference Updated Network Diagram
 * All Team Members present on their GitHub repo portions referencing their features listed above
 
 
