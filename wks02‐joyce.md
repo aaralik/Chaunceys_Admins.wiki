@@ -51,7 +51,7 @@ From the command line type `gpupdate /force` and it should show the new corporat
 
 ## DFS Verification
 
-Like on [wks01](url), we are going to perform the following commands:
+Like on [wks01](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01‐joyce#dfs-verification), we are going to perform the following commands:
 
 ```
 gpupdate /force
@@ -70,4 +70,4 @@ Write a test file:
 echo "DFS test" > H:\test.txt
 ```
 
-Now we can perform the last part of our verification on [mgmt01](url). 
+Now we can perform the last part of our verification on [mgmt01](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01‐joyce#create-dfs-namespace--add-targets). 
