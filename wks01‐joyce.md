@@ -51,6 +51,20 @@ From the command line, type `gpupdate /force` and it should show the new corpora
 
 ***
 
+## Time Synchronization
+
+We used the following commands below to make sure wks01 and wks02 are on the same time zone as the other machines:
+
+```
+Set-TimeZone -Id "Eastern Standard Time"
+w32tm /config /manualpeerlist:172.16.1.12 /syncfromflags:manual /update
+w32tm /resync /force
+Get-Date
+```
+
+***
+
+
 ## DFS Verification
 
 Now we are going to perform the following commands to complete our verification of DFS on wks01: 
