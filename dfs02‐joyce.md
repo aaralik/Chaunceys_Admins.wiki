@@ -69,3 +69,33 @@ Set-Acl "C:\DFSRoots\Homes" $acl
 
 The next steps will be performed on the mgmt01 machine, and you can find the documentation [here](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01‐joyce#create-dfs-namespace--add-targets).
 
+## Creating directorys and SMBShare:
+
+We also used the following commands on both of the dfs machines to create directories and create the SmbShare for Authenticated Users and Administrators specifically:
+
+```
+mkdir C:\DFSRoots\Profiles
+mkdir C:\DFSRoots\Homes
+
+New-SmbShare -Name "Profiles$" -Path "C:\DFSRoots\Profiles" -FullAccess "Authenticated Users","Administrators"
+New-SmbShare -Name "Homes$" -Path "C:\DFSRoots\Homes" -FullAccess "Authenticated Users","Administrators"
+
+icacls C:\DFSRoots\Profiles /inheritance:r
+icacls C:\DFSRoots\Profiles /grant "SYSTEM:(OI)(CI)F"
+icacls C:\DFSRoots\Profiles /grant "Administrators:(OI)(CI)F"
+icacls C:\DFSRoots\Profiles /grant "Authenticated Users:(AD)"
+icacls C:\DFSRoots\Profiles /grant "Authenticated Users:(RX)"
+icacls C:\DFSRoots\Profiles /grant "CREATOR OWNER:(OI)(CI)F"
+
+icacls C:\DFSRoots\Homes /inheritance:r
+icacls C:\DFSRoots\Homes /grant "SYSTEM:(OI)(CI)F"
+icacls C:\DFSRoots\Homes /grant "Administrators:(OI)(CI)F"
+icacls C:\DFSRoots\Homes /grant "Authenticated Users:(AD)"
+icacls C:\DFSRoots\Homes /grant "Authenticated Users:(RX)"
+icacls C:\DFSRoots\Homes /grant "CREATOR OWNER:(OI)(CI)F"
+
+Install-WindowsFeature FS-DFS-Namespace, FS-DFS-Replication -IncludeManagementTools
+
+dfsrdiag pollad
+Restart-Service DFSR
+```
