@@ -73,7 +73,10 @@ echo "DFS test" > H:\test.txt
 ```
 
 gpupdate /force — forces an immediate refresh of Group Policy on the workstation, so the H: drive mapping GPO is applied without waiting for the next cycle
+
 gpresult /r /scope:user — shows which GPOs are actually being applied to the logged-in user; you'd look here if the drive isn't mapping to confirm the policy is in scope
+
 Get-PSDrive H — confirms that PowerShell recognizes the H: drive as a mapped drive (root, provider, etc.).
+
 echo "DFS test" > H:\test.txt — writes a test file through the mapped drive to confirm it's writable, not just visible
 
