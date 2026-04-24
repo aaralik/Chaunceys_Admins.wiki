@@ -20,7 +20,7 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [9.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-91)<br>[9.1 Video](https://drive.google.com/file/d/1n77LArg6vP99xdu9z8kXryfw3x3W5Dzx/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [10.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-101)<br>[10.1 Video](no link yet) |
+| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [10.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-101)<br>[10.1 Video](https://drive.google.com/file/d/1AQ9YYKaBhtRc9TL4g5ygbPNch-jcnySg/view?usp=sharing)<br>[10.2 Video](https://drive.google.com/file/d/1s96k7t7QLk7NT5bzvUSrK0oT8i6wvXB5/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 11 | Use Ansible to install an apt-package. |[11.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-111)<br>[11.1 Video](https://drive.google.com/file/d/1D0SjxSmc1mx2rgm_yV7ebSFqdi1Ff20c/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
