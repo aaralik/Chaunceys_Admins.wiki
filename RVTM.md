@@ -16,7 +16,7 @@
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 7 | Install Docker and a wiki/application of your choice on Docker. (NOT WORDPRESS!) | [7.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-71)<br>[7.1 Video](https://drive.google.com/file/d/1tPX4j5dtW7-dVYuOdRVa07bH25z6jJAF/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
-| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [8.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-81)<br>[8.1 Video](https://drive.google.com/file/d/1OKG45qnQ-wEV_rdqwIO5gzPnwUTUMFdC/view?usp=sharing) |
+| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [8.1 Test WIP](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-81)<br>[8.1 Video](https://drive.google.com/file/d/1OKG45qnQ-wEV_rdqwIO5gzPnwUTUMFdC/view?usp=sharing)<br>[8.2 Video](https://drive.google.com/file/d/1BG9YjHp8OJIIkCuBu556AhDUNdSohQzR/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [9.1 Test](https://github.com/aaralik/Chaunceys_Admins/wiki/requirements#test-91)<br>[9.1 Video](https://drive.google.com/file/d/1n77LArg6vP99xdu9z8kXryfw3x3W5Dzx/view?usp=sharing) |
 ||🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫 🦫
