@@ -25,6 +25,8 @@ Don't forget to `sudo netplan apply` and now when you type `ip a` you should be 
 
 ***
 
+## Milestone02~~
+
 ## Account Creation
 
 `passwd`
