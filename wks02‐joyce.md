@@ -64,10 +64,8 @@ Check that the H drive is mapped:
 Get-PSDrive H
 ```
 
-Write a test file:
-
-```
-echo "DFS test" > H:\test.txt
-```
+Add test files into the drive!
 
 Now we can perform the last part of our verification on [mgmt01](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01‐joyce#create-dfs-namespace--add-targets). 
+
+<img width="767" height="581" alt="image" src="https://github.com/user-attachments/assets/5d3aeebc-bca7-4f2c-b1c4-91a791810fd7" />
