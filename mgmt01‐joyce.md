@@ -297,3 +297,13 @@ After performing both verifications, we can now perform the final verification s
 ```
 Get-ChildItem "\\chauncey.local\Homes\chauncey-user"
 ```
+
+***
+***
+
+## RDP GPO for wks01 and wks02
+
+On mgmt01, the first thing we must do is install the **Group Policy Management Console**, as it is not installed by default. We did this using PowerShell by entering the following command:
+
+`Add-WindowsFeature GPMC`
+
