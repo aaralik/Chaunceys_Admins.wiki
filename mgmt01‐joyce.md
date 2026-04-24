@@ -274,3 +274,20 @@ Set-GPRegistryValue -Name $gpo `
 We can also set the profile and home directory paths for users from PowerShell using the commands seen below:
 
 ```
+Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" | ForEach-Object {
+    Set-ADUser $_ `
+      -ProfilePath "\\chauncey.local\Profiles\$($_.SamAccountName)" `
+      -HomeDirectory "\\chauncey.local\Homes\$($_.SamAccountName)" `
+      -HomeDrive "H:"
+}
+```
+
+To verify, use the commands below: 
+
+```
+Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" `
+  -Properties ProfilePath, HomeDirectory, HomeDrive | `
+  Select-Object Name, ProfilePath, HomeDirectory, HomeDrive
+```
+
+The rest of the verification can be found on the documentation pages for [wks01](url) and [wks02](url). 
