@@ -276,6 +276,123 @@ Then to apply it on CMD for each respective workstation gpupdate /force
 
 **Steps:** 
 
+Creating a DFS namespace & Add targets
+
+To continue with our DFS creation, we are going to do the following commands on our mgmt01 machine:
+
+```
+New-DfsnRoot -TargetPath "\\dfs01-joyce\Profiles$" -Type DomainV2 -Path "\\chauncey.local\Profiles"
+New-DfsnRoot -TargetPath "\\dfs01-joyce\Homes$" -Type DomainV2 -Path "\\chauncey.local\Homes"
+
+New-DfsnRootTarget -Path "\\chauncey.local\Profiles" -TargetPath "\\dfs02-joyce\Profiles$"
+New-DfsnRootTarget -Path "\\chauncey.local\Homes" -TargetPath "\\dfs02-joyce\Homes$"
+```
+
+You can verify the commands above by running the commands below: 
+
+```
+Get-DfsnRootTarget -Path "\\chauncey.local\Profiles"
+Get-DfsnRootTarget -Path "\\chauncey.local\Homes"
+```
+
+Now we can set-up the actual DFS Replication using the commands below: 
+
+```
+New-DfsReplicationGroup -GroupName "ProfilesRG" -DomainName "chauncey.local"
+New-DfsReplicatedFolder -GroupName "ProfilesRG" -FolderName "Profiles" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "ProfilesRG" -ComputerName "dfs01-joyce" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "ProfilesRG" -ComputerName "dfs02-joyce" -DomainName "chauncey.local"
+Set-DfsrMembership -GroupName "ProfilesRG" -FolderName "Profiles" -ComputerName "dfs01-joyce" -ContentPath "C:\DFSRoots\Profiles" -PrimaryMember $true -DomainName "chauncey.local" -Force
+Set-DfsrMembership -GroupName "ProfilesRG" -FolderName "Profiles" -ComputerName "dfs02-joyce" -ContentPath "C:\DFSRoots\Profiles" -PrimaryMember $false -DomainName "chauncey.local" -Force
+Add-DfsrConnection -GroupName "ProfilesRG" -SourceComputerName "dfs01-joyce" -DestinationComputerName "dfs02-joyce" -DomainName "chauncey.local"
+New-DfsReplicationGroup -GroupName "HomesRG" -DomainName "chauncey.local"
+New-DfsReplicatedFolder -GroupName "HomesRG" -FolderName "Homes" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "HomesRG" -ComputerName "dfs01-joyce" -DomainName "chauncey.local"
+Add-DfsrMember -GroupName "HomesRG" -ComputerName "dfs02-joyce" -DomainName "chauncey.local"
+Set-DfsrMembership -GroupName "HomesRG" -FolderName "Homes" -ComputerName "dfs01-joyce" -ContentPath "C:\DFSRoots\Homes" -PrimaryMember $true -DomainName "chauncey.local" -Force
+Set-DfsrMembership -GroupName "HomesRG" -FolderName "Homes" -ComputerName "dfs02-joyce" -ContentPath "C:\DFSRoots\Homes" -PrimaryMember $false -DomainName "chauncey.local" -Force
+Add-DfsrConnection -GroupName "HomesRG" -SourceComputerName "dfs01-joyce" -DestinationComputerName "dfs02-joyce" -DomainName "chauncey.local"
+```
+
+Now we can create and configure the GPO, which can all be done through powershell using the following commands: 
+
+```
+New-GPO -Name "DFS-ProfileRedirection" -Domain "chauncey.local"
+New-GPLink -Name "DFS-ProfileRedirection" -Target "OU=The Computers,DC=chauncey,DC=local"
+
+$gpo = "DFS-ProfileRedirection"
+
+Set-GPRegistryValue -Name $gpo `
+  -Key "HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders" `
+  -ValueName "Personal" -Type ExpandString `
+  -Value "\\chauncey.local\Homes\%USERNAME%"
+
+Set-GPRegistryValue -Name $gpo `
+  -Key "HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders" `
+  -ValueName "Desktop" -Type ExpandString `
+  -Value "\\chauncey.local\Profiles\%USERNAME%\Desktop"
+```
+
+We will be creating the users, OU, and the set profile paths:
+
+```
+New-ADUser -Name "wks01-user" -SamAccountName "wks01-user" -AccountPassword (ConvertTo-SecureString "Chauncey1!" -AsPlainText -Force) -Enabled $true
+New-ADUser -Name "wks02-user" -SamAccountName "wks02-user" -AccountPassword (ConvertTo-SecureString "Chauncey1!" -AsPlainText -Force) -Enabled $true
+ 
+New-ADOrganizationalUnit -Name "Workstation Users" -Path "DC=chauncey,DC=local"
+ 
+Move-ADObject -Identity "CN=wks01-user,CN=Users,DC=chauncey,DC=local" -TargetPath "OU=The Computers,DC=chauncey,DC=local"
+Move-ADObject -Identity "CN=wks02-user,CN=Users,DC=chauncey,DC=local" -TargetPath "OU=The Computers,DC=chauncey,DC=local"
+ 
+Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" | ForEach-Object {
+    Set-ADUser $_ `
+      -ProfilePath "\\chauncey.local\Profiles\$($_.SamAccountName)" `
+      -HomeDirectory "\\chauncey.local\HomeDirectories\$($_.SamAccountName)" `
+      -HomeDrive "H:"
+}
+```
+
+We can also set the profile and home directory paths for users from PowerShell using the commands seen below:
+
+```
+Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" | ForEach-Object {
+    Set-ADUser $_ `
+      -ProfilePath "\\chauncey.local\Profiles\$($_.SamAccountName)" `
+      -HomeDirectory "\\chauncey.local\Homes\$($_.SamAccountName)" `
+      -HomeDrive "H:"
+}
+```
+
+To verify, use the commands below: 
+
+```
+Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" `
+  -Properties ProfilePath, HomeDirectory, HomeDrive | `
+  Select-Object Name, ProfilePath, HomeDirectory, HomeDrive
+```
+
+Creating the the profile path, home directory, and home drive for chauncey-da: 
+
+```
+Set-ADUser chauncey-da `
+  -ProfilePath "\\chauncey.local\Profiles\chauncey-da" `
+  -HomeDirectory "\\chauncey.local\Homes\chauncey-da" `
+  -HomeDrive "H:"
+
+Get-ADUser chauncey-da -Properties ProfilePath,HomeDirectory,HomeDrive
+```
+
+The next step of the verification can be found on the documentation pages for [wks01](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01‐joyce#dfs-verification) and [wks02](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02‐joyce#dfs-verification). 
+
+After performing both verifications, we can now perform the final verification step with the following command on mgmt01:
+
+```
+Get-ChildItem "\\chauncey.local\Homes\chauncey-user"
+```
+
+From here on, head to WKS01 and WKS02 to see the H: drive appear in "This PC" section. Create a file and make sure that it appears in both!
+
+
 ***
 
 ## Test 11.1
