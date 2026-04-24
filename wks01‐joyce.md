@@ -37,7 +37,7 @@ We then added "chauncey.local" to the domain and created PTR records for it in m
 
 ## DHCP & DYNAMIC IP ADDRESS
 
-For milestone02, we are changing from static to dynamic. For this to work, first the dhcp machines should be configured. After that we will be going to the command line and typing the following:
+For milestone02, we are changing from static to dynamic. For this to work, first, the DHCP machines should be configured. After that, we will be going to the command line and typing the following:
 
 ```
 ipconfig /release
@@ -47,4 +47,33 @@ ipconfig /all
 
 ## Milestone03~~
 
-From the command line type `gpupdate /force` and it should show the new corporate wallpaper!
+From the command line, type `gpupdate /force` and it should show the new corporate wallpaper!
+
+***
+
+## DFS Verification
+
+Now we are going to perform the following commands to complete our verification of DFS on wks01: 
+
+```
+gpupdate /force
+gpresult /r /scope:user
+```
+
+Check that the H drive is mapped: 
+
+```
+Get-PSDrive H
+```
+
+Write a test file:
+
+```
+echo "DFS test" > H:\test.txt
+```
+
+gpupdate /force — forces an immediate refresh of Group Policy on the workstation, so the H: drive mapping GPO is applied without waiting for the next cycle
+gpresult /r /scope:user — shows which GPOs are actually being applied to the logged-in user; you'd look here if the drive isn't mapping to confirm the policy is in scope
+Get-PSDrive H — confirms that PowerShell recognizes the H: drive as a mapped drive (root, provider, etc.).
+echo "DFS test" > H:\test.txt — writes a test file through the mapped drive to confirm it's writable, not just visible
+
