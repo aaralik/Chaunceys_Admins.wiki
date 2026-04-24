@@ -42,6 +42,7 @@ The next task we have to do is create a domain group policy that moves wks01 and
 To do this, we want to run the following commands: 
 
 ```
+Install-WindowsFeature FS-DFS-Namespace, FS-DFS-Replication -IncludeManagementTools
 New-Item -Path "C:\DFSRoots\Homes" -ItemType Directory -Force
 New-Item -Path "C:\DFSRoots\Profiles" -ItemType Directory -Force
  
@@ -95,8 +96,6 @@ icacls C:\DFSRoots\Homes /grant "Administrators:(OI)(CI)F"
 icacls C:\DFSRoots\Homes /grant "Authenticated Users:(AD)"
 icacls C:\DFSRoots\Homes /grant "Authenticated Users:(RX)"
 icacls C:\DFSRoots\Homes /grant "CREATOR OWNER:(OI)(CI)F"
-
-Install-WindowsFeature FS-DFS-Namespace, FS-DFS-Replication -IncludeManagementTools
 
 dfsrdiag pollad
 Restart-Service DFSR
