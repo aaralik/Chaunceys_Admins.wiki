@@ -67,7 +67,7 @@ Set-Acl "C:\DFSRoots\Homes" $acl
 ```
 <img width="512" height="81" alt="image" src="https://github.com/user-attachments/assets/70e038dd-45ae-4570-92bd-f210e1bbe2c0" />
 
-### **Be sure to run on DFS01 FIRST**
+### **Be sure to run on DFS01 FIRST however, all commands remain the same on [dfs02](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs02‐joyce#dfs-profile-redirection---w-group-policy)**
 
 The next steps will be performed on the mgmt01 machine, and you can find the documentation [here](https://github.com/aaralik/Chaunceys_Admins/wiki/mgmt01‐joyce#create-dfs-namespace--add-targets).
 
