@@ -224,6 +224,91 @@ Then, we navigated to one of our Windows machines and can see that our gitea is 
 
 **Steps:** 
 
+On mgmt01, the first thing we must do is install the **Group Policy Management Console**, as it is not installed by default. We did this using PowerShell by entering the following command:
+
+`Add-WindowsFeature GPMC`
+
+We Created a GPO and linked it:
+
+* Server Manager → Tools → Group Policy Management 
+  * Forest: chauncey.local → Domains → chauncey.local
+
+<img width="611" height="374" alt="image" src="https://github.com/user-attachments/assets/5c27d873-a3ed-4e5e-9cdf-97bfb7b9cd8c" />
+
+Security Filtering:
+
+Authenticated Users
+
+Delegation (Advanced):
+
+Authenticated Users → Read + Apply Group Policy
+
+***
+Computer Configuration
+→ Policies
+→ Administrative Templates
+→ Windows Components
+→ Remote Desktop Services
+→ Remote Desktop Session Host
+→ Connections
+
+Allow users to connect remotely using Remote Desktop Services → Enabled
+
+***
+
+Computer Configuration
+→ Policies
+→ Administrative Templates
+→ Windows Components
+→ Remote Desktop Services
+→ Remote Desktop Session Host
+→ Security
+
+Require use of specific security layer
+
+Enabled
+Security Layer: RDP
+
+2. Require user authentication (NLA)
+
+Disabled
+
+***
+Setting up Firewall Rules:
+
+Computer Configuration
+→ Policies
+→ Windows Settings
+→ Security Settings
+→ Windows Defender Firewall with Advanced Security
+→ Inbound Rules
+
+Created rule:
+
+Type: Predefined
+Selected: Remote Desktop
+Allowed connection
+
+Results should look like this:
+
+TCP-In enabled
+UDP-In enabled 
+Shadow rule enabled 
+
+***
+
+To ensure RDP wasn't blocked, we used the following commands:
+
+```
+Set-ItemProperty -Path "HKLM:\System\CurrentControlSet\Control\Terminal Server" -Name "fDenyTSConnections" -Value 0
+netsh advfirewall firewall set rule group="Remote Desktop" new enable=yes
+Restart-Service TermService -Force
+```
+
+You should now be able to RDP into wks02 from wks01 and from wks01 to wks02!!!
+
+<img width="849" height="557" alt="image" src="https://github.com/user-attachments/assets/900ba237-a544-47f4-946d-84f37dc3c7f6" />
+
 ***
 
 ## Test 9.1
