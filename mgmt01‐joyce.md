@@ -413,4 +413,4 @@ netsh advfirewall firewall set rule group="Remote Desktop" new enable=yes
 Restart-Service TermService -Force
 ```
 
-You should now be able to RDP into 
+You should now be able to RDP into wks02 from wks01 and from wks01 to wks02!!!
