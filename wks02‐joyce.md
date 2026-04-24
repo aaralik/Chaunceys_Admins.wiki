@@ -46,3 +46,28 @@ ipconfig /all
 ## Milestone03~~
 
 From the command line type `gpupdate /force` and it should show the new corporate wallpaper!
+
+***
+
+## DFS Verification
+
+Like on [wks01](url), we are going to perform the following commands:
+
+```
+gpupdate /force
+gpresult /r /scope:user
+```
+
+Check that the H drive is mapped: 
+
+```
+Get-PSDrive H
+```
+
+Write a test file:
+
+```
+echo "DFS test" > H:\test.txt
+```
+
+Now we can perform the last part of our verification on [mgmt01](url). 
