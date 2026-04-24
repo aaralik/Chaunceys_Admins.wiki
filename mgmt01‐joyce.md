@@ -211,6 +211,3 @@ Desktop Wallpaper → Enabled   |  `\\MGMT01-JOYCE\Wallpaper\Chauncey.jpg`   |  
 
 
 Then to apply it on CMD for each respective workstation   `gpupdate /force`
-
-
-
