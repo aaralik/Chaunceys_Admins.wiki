@@ -45,7 +45,7 @@ Provide a quick video proving:
 * [wks01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01%E2%80%90joyce#milestone03)
 * [wks02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02%E2%80%90joyce#milestone03)
 * [dhcp01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp01%E2%80%90joyce)
-* [dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp0202%E2%80%90joyce)
+* [dhcp02-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dhcp02%E2%80%90joyce)
 * [util-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/util%E2%80%90joyce)
 * [docker01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/docker01%E2%80%90joyce)
 * [dfs01-joyce](https://github.com/aaralik/Chaunceys_Admins/wiki/dfs01%E2%80%90joyce)
