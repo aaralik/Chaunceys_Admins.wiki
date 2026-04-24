@@ -78,6 +78,8 @@ gpresult /r /scope:user — shows which GPOs are actually being applied to the l
 
 Get-PSDrive H — confirms that PowerShell recognizes the H: drive as a mapped drive (root, provider, etc.).
 
-echo "DFS test" > H:\test.txt — writes a test file through the mapped drive to confirm it's writable, not just visible
+Add test files into the drive!
+
+<img width="767" height="581" alt="image" src="https://github.com/user-attachments/assets/5d3aeebc-bca7-4f2c-b1c4-91a791810fd7" />
 
 Now perform the same thing on [wks02](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02‐joyce#dfs-verification)
