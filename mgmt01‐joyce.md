@@ -252,3 +252,25 @@ Set-DfsrMembership -GroupName "HomesRG" -FolderName "Homes" -ComputerName "dfs02
 Add-DfsrConnection -GroupName "HomesRG" -SourceComputerName "dfs01-joyce" -DestinationComputerName "dfs02-joyce" -DomainName "chauncey.local"
 ```
 
+Now we can create and configure the GPO, which can all be done through powershell using the following commands: 
+
+```
+New-GPO -Name "DFS-ProfileRedirection" -Domain "chauncey.local"
+New-GPLink -Name "DFS-ProfileRedirection" -Target "OU=The Computers,DC=chauncey,DC=local"
+
+$gpo = "DFS-ProfileRedirection"
+
+Set-GPRegistryValue -Name $gpo `
+  -Key "HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders" `
+  -ValueName "Personal" -Type ExpandString `
+  -Value "\\chauncey.local\Homes\%USERNAME%"
+
+Set-GPRegistryValue -Name $gpo `
+  -Key "HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders" `
+  -ValueName "Desktop" -Type ExpandString `
+  -Value "\\chauncey.local\Profiles\%USERNAME%\Desktop"
+```
+
+We can also set the profile and home directory paths for users from PowerShell using the commands seen below:
+
+```
