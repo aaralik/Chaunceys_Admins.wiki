@@ -271,6 +271,25 @@ Set-GPRegistryValue -Name $gpo `
   -Value "\\chauncey.local\Profiles\%USERNAME%\Desktop"
 ```
 
+We will be creating the users, OU, and the set profile paths:
+
+```
+New-ADUser -Name "wks01-user" -SamAccountName "wks01-user" -AccountPassword (ConvertTo-SecureString "Chauncey1!" -AsPlainText -Force) -Enabled $true
+New-ADUser -Name "wks02-user" -SamAccountName "wks02-user" -AccountPassword (ConvertTo-SecureString "Chauncey1!" -AsPlainText -Force) -Enabled $true
+ 
+New-ADOrganizationalUnit -Name "Workstation Users" -Path "DC=chauncey,DC=local"
+ 
+Move-ADObject -Identity "CN=wks01-user,CN=Users,DC=chauncey,DC=local" -TargetPath "OU=The Computers,DC=chauncey,DC=local"
+Move-ADObject -Identity "CN=wks02-user,CN=Users,DC=chauncey,DC=local" -TargetPath "OU=The Computers,DC=chauncey,DC=local"
+ 
+Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" | ForEach-Object {
+    Set-ADUser $_ `
+      -ProfilePath "\\chauncey.local\Profiles\$($_.SamAccountName)" `
+      -HomeDirectory "\\chauncey.local\HomeDirectories\$($_.SamAccountName)" `
+      -HomeDrive "H:"
+}
+```
+
 We can also set the profile and home directory paths for users from PowerShell using the commands seen below:
 
 ```
@@ -289,6 +308,15 @@ Get-ADUser -Filter * -SearchBase "OU=The Computers,DC=chauncey,DC=local" `
   -Properties ProfilePath, HomeDirectory, HomeDrive | `
   Select-Object Name, ProfilePath, HomeDirectory, HomeDrive
 ```
+Creating the the profile path, home directory, and home drive for chauncey-da
+```
+Set-ADUser chauncey-da `
+  -ProfilePath "\\chauncey.local\Profiles\chauncey-da" `
+  -HomeDirectory "\\chauncey.local\Homes\chauncey-da" `
+  -HomeDrive "H:"
+
+Get-ADUser chauncey-da -Properties ProfilePath,HomeDirectory,HomeDrive
+```
 
 The next step of the verification can be found on the documentation pages for [wks01](https://github.com/aaralik/Chaunceys_Admins/wiki/wks01‐joyce#dfs-verification) and [wks02](https://github.com/aaralik/Chaunceys_Admins/wiki/wks02‐joyce#dfs-verification). 
 
@@ -298,7 +326,8 @@ After performing both verifications, we can now perform the final verification s
 Get-ChildItem "\\chauncey.local\Homes\chauncey-user"
 ```
 
-***
+There should be an "H:" drive visible on both wks01 and wks02 and you should be able to create files in them and have them transfer over to each other!
+
 ***
 
 ## RDP GPO for wks01 and wks02
@@ -307,3 +336,81 @@ On mgmt01, the first thing we must do is install the **Group Policy Management C
 
 `Add-WindowsFeature GPMC`
 
+We Created a GPO and linked it:
+
+* Server Manager → Tools → Group Policy Management 
+  * Forest: chauncey.local → Domains → chauncey.local
+
+<img width="611" height="374" alt="image" src="https://github.com/user-attachments/assets/5c27d873-a3ed-4e5e-9cdf-97bfb7b9cd8c" />
+
+Security Filtering:
+
+Authenticated Users
+
+Delegation (Advanced):
+
+Authenticated Users → Read + Apply Group Policy
+
+***
+Computer Configuration
+→ Policies
+→ Administrative Templates
+→ Windows Components
+→ Remote Desktop Services
+→ Remote Desktop Session Host
+→ Connections
+
+Allow users to connect remotely using Remote Desktop Services → Enabled
+
+***
+
+Computer Configuration
+→ Policies
+→ Administrative Templates
+→ Windows Components
+→ Remote Desktop Services
+→ Remote Desktop Session Host
+→ Security
+
+Require use of specific security layer
+
+Enabled
+Security Layer: RDP
+
+2. Require user authentication (NLA)
+
+Disabled
+
+***
+Setting up Firewall Rules:
+
+Computer Configuration
+→ Policies
+→ Windows Settings
+→ Security Settings
+→ Windows Defender Firewall with Advanced Security
+→ Inbound Rules
+
+Created rule:
+
+Type: Predefined
+Selected: Remote Desktop
+Allowed connection
+
+Results should look like this:
+
+TCP-In enabled
+UDP-In enabled 
+Shadow rule enabled 
+
+***
+
+To ensure RDP wasn't blocked, we used the following commands:
+
+```
+Set-ItemProperty -Path "HKLM:\System\CurrentControlSet\Control\Terminal Server" -Name "fDenyTSConnections" -Value 0
+netsh advfirewall firewall set rule group="Remote Desktop" new enable=yes
+Restart-Service TermService -Force
+```
+
+You should now be able to RDP into 
