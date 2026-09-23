@@ -1,7 +1,5 @@
 ### Objectives
 
-https://drive.google.com/drive/folders/1tHvweFccgc4HZKmM_9ub8xYkao1fEwO8?usp=sharing
-
 GitHub repo should contain the following:
 
 * Incorporation of...
