@@ -2,8 +2,6 @@
 
 GitHub repo should contain the following:
 
-https://drive.google.com/drive/folders/19D3rK-DuXLsnd_YZ1-NMSMA8J_VthN-Q?usp=drive_link
-
 * Incorporation of...
 
   *  Wiki
